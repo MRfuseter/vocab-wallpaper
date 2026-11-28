@@ -1,38 +1,110 @@
 {
-  "day": 32,
+  "day": 33,
   "totalDays": 298,
-  "generatedAt": "2026-11-28T02:47:05.742Z",
+  "generatedAt": "2026-11-28T22:48:50.354Z",
   "words": [
     {
-      "day": 32,
-      "no": 311,
-      "en": "drive",
-      "pos": "n., v.",
+      "day": 33,
+      "no": 321,
+      "en": "then",
+      "pos": "adv.",
       "level": "A1",
-      "ipa": "/draɪv/",
-      "th": "การขับรถ; ขับ",
+      "ipa": "/ðen/",
+      "th": "แล้ว, ตอนนั้น",
       "done": false
     },
     {
-      "day": 32,
-      "no": 312,
-      "en": "phrase",
+      "day": 33,
+      "no": 322,
+      "en": "child",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/freɪz/",
-      "th": "วลี",
+      "ipa": "/tʃaɪld/",
+      "th": "เด็ก",
       "done": false
     },
     {
-      "day": 32,
-      "no": 313,
-      "en": "early",
-      "pos": "adj., adv.",
+      "day": 33,
+      "no": 323,
+      "en": "science",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈɜːrli/",
-      "th": "เช้า, แต่เนิ่นๆ",
+      "ipa": "/ˈsaɪəns/",
+      "th": "วิทยาศาสตร์",
       "done": false
     },
+    {
+      "day": 33,
+      "no": 324,
+      "en": "word",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/wɜːrd/",
+      "th": "คำ",
+      "done": false
+    },
+    {
+      "day": 33,
+      "no": 325,
+      "en": "share",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/ʃer/",
+      "th": "หุ้น; แบ่งปัน",
+      "done": false
+    },
+    {
+      "day": 33,
+      "no": 326,
+      "en": "future",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/ˈfjuːtʃər/",
+      "th": "อนาคต",
+      "done": false
+    },
+    {
+      "day": 33,
+      "no": 327,
+      "en": "email",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/ˈiːmeɪl/",
+      "th": "อีเมล; ส่งอีเมล",
+      "done": false
+    },
+    {
+      "day": 33,
+      "no": 328,
+      "en": "hungry",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈhʌŋɡri/",
+      "th": "หิว",
+      "done": false
+    },
+    {
+      "day": 33,
+      "no": 329,
+      "en": "window",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈwɪndəʊ/",
+      "th": "หน้าต่าง",
+      "done": false
+    },
+    {
+      "day": 33,
+      "no": 330,
+      "en": "young",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/jʌŋ/",
+      "th": "หนุ่มสาว, อายุน้อย",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 32,
       "no": 314,
@@ -44,95 +116,23 @@
       "done": false
     },
     {
-      "day": 32,
-      "no": 315,
-      "en": "they",
+      "day": 30,
+      "no": 292,
+      "en": "breakfast",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈbrekfəst/",
+      "th": "อาหารเช้า",
+      "done": false
+    },
+    {
+      "day": 26,
+      "no": 258,
+      "en": "everything",
       "pos": "pron.",
       "level": "A1",
-      "ipa": "/ðeɪ/",
-      "th": "พวกเขา",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 316,
-      "en": "cut",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/kʌt/",
-      "th": "การตัด, แผล; ตัด",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 317,
-      "en": "nose",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/nəʊz/",
-      "th": "จมูก",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 318,
-      "en": "eight",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/eɪt/",
-      "th": "แปด",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 319,
-      "en": "family",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/ˈfæməli/",
-      "th": "ครอบครัว",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 320,
-      "en": "scientist",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈsaɪəntɪst/",
-      "th": "นักวิทยาศาสตร์",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 31,
-      "no": 306,
-      "en": "shirt",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ʃɜːrt/",
-      "th": "เสื้อเชิ้ต",
-      "done": false
-    },
-    {
-      "day": 29,
-      "no": 284,
-      "en": "somebody",
-      "pos": "pron.",
-      "level": "A1",
-      "ipa": "/ˈsʌmbədi/",
-      "th": "ใครบางคน",
-      "done": false
-    },
-    {
-      "day": 25,
-      "no": 250,
-      "en": "piano",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/piˈænəʊ/",
-      "th": "เปียโน",
+      "ipa": "/ˈevriθɪŋ/",
+      "th": "ทุกสิ่ง",
       "done": false
     }
   ]
