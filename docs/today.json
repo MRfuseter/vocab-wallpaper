@@ -1,18 +1,110 @@
 {
-  "day": 33,
+  "day": 34,
   "totalDays": 298,
-  "generatedAt": "2026-11-29T01:24:28.389Z",
+  "generatedAt": "2026-11-29T23:09:21.987Z",
   "words": [
     {
-      "day": 33,
-      "no": 321,
-      "en": "then",
-      "pos": "adv.",
+      "day": 34,
+      "no": 331,
+      "en": "piece",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ðen/",
-      "th": "แล้ว, ตอนนั้น",
+      "ipa": "/piːs/",
+      "th": "ชิ้น",
       "done": false
     },
+    {
+      "day": 34,
+      "no": 332,
+      "en": "tall",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/tɔːl/",
+      "th": "สูง",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 333,
+      "en": "break",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/breɪk/",
+      "th": "ช่วงพัก; ทำแตก, หัก",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 334,
+      "en": "fourth",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/fɔːrθ/",
+      "th": "ที่สี่",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 335,
+      "en": "friend",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/frend/",
+      "th": "เพื่อน",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 336,
+      "en": "video",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈvɪdiəʊ/",
+      "th": "วิดีโอ",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 337,
+      "en": "wake",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/weɪk/",
+      "th": "ตื่น",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 338,
+      "en": "wrong",
+      "pos": "adj., adv., n.",
+      "level": "A1",
+      "ipa": "/rɔːŋ/",
+      "th": "ผิด",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 339,
+      "en": "purple",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/ˈpɜːrpl/",
+      "th": "สีม่วง",
+      "done": false
+    },
+    {
+      "day": 34,
+      "no": 340,
+      "en": "new",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/nuː/",
+      "th": "ใหม่",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 33,
       "no": 322,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 33,
-      "no": 323,
-      "en": "science",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈsaɪəns/",
-      "th": "วิทยาศาสตร์",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 324,
-      "en": "word",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/wɜːrd/",
-      "th": "คำ",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 325,
-      "en": "share",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/ʃer/",
-      "th": "หุ้น; แบ่งปัน",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 326,
-      "en": "future",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/ˈfjuːtʃər/",
-      "th": "อนาคต",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 327,
-      "en": "email",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/ˈiːmeɪl/",
-      "th": "อีเมล; ส่งอีเมล",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 328,
-      "en": "hungry",
+      "day": 31,
+      "no": 310,
+      "en": "bad",
       "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈhʌŋɡri/",
-      "th": "หิว",
+      "ipa": "/bæd/",
+      "th": "ไม่ดี, เลว",
       "done": false
     },
     {
-      "day": 33,
-      "no": 329,
-      "en": "window",
-      "pos": "n.",
+      "day": 27,
+      "no": 266,
+      "en": "improve",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/ˈwɪndəʊ/",
-      "th": "หน้าต่าง",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 330,
-      "en": "young",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/jʌŋ/",
-      "th": "หนุ่มสาว, อายุน้อย",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 32,
-      "no": 314,
-      "en": "between",
-      "pos": "adv., prep.",
-      "level": "A1",
-      "ipa": "/bɪˈtwiːn/",
-      "th": "ระหว่าง",
-      "done": false
-    },
-    {
-      "day": 30,
-      "no": 292,
-      "en": "breakfast",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbrekfəst/",
-      "th": "อาหารเช้า",
-      "done": false
-    },
-    {
-      "day": 26,
-      "no": 258,
-      "en": "everything",
-      "pos": "pron.",
-      "level": "A1",
-      "ipa": "/ˈevriθɪŋ/",
-      "th": "ทุกสิ่ง",
+      "ipa": "/ɪmˈpruːv/",
+      "th": "ปรับปรุง, พัฒนา",
       "done": false
     }
   ]
