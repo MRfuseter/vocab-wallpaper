@@ -1,98 +1,110 @@
 {
-  "day": 34,
+  "day": 35,
   "totalDays": 298,
-  "generatedAt": "2026-11-30T02:00:07.645Z",
+  "generatedAt": "2026-12-01T07:44:51.600Z",
   "words": [
     {
-      "day": 34,
-      "no": 331,
-      "en": "piece",
-      "pos": "n.",
+      "day": 35,
+      "no": 341,
+      "en": "this",
+      "pos": "adv., det., pron.",
       "level": "A1",
-      "ipa": "/piːs/",
-      "th": "ชิ้น",
+      "ipa": "/ðɪs/",
+      "th": "นี่, นี้",
       "done": false
     },
     {
-      "day": 34,
-      "no": 332,
-      "en": "tall",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/tɔːl/",
-      "th": "สูง",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 333,
-      "en": "break",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/breɪk/",
-      "th": "ช่วงพัก; ทำแตก, หัก",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 334,
-      "en": "fourth",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/fɔːrθ/",
-      "th": "ที่สี่",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 335,
-      "en": "friend",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/frend/",
-      "th": "เพื่อน",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 336,
-      "en": "video",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈvɪdiəʊ/",
-      "th": "วิดีโอ",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 337,
-      "en": "wake",
+      "day": 35,
+      "no": 342,
+      "en": "remember",
       "pos": "v.",
       "level": "A1",
-      "ipa": "/weɪk/",
-      "th": "ตื่น",
+      "ipa": "/rɪˈmembər/",
+      "th": "จำ",
       "done": false
     },
     {
-      "day": 34,
-      "no": 338,
-      "en": "wrong",
-      "pos": "adj., adv., n.",
-      "level": "A1",
-      "ipa": "/rɔːŋ/",
-      "th": "ผิด",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 339,
-      "en": "purple",
+      "day": 35,
+      "no": 343,
+      "en": "fat",
       "pos": "adj., n.",
       "level": "A1",
-      "ipa": "/ˈpɜːrpl/",
-      "th": "สีม่วง",
+      "ipa": "/fæt/",
+      "th": "อ้วน; ไขมัน",
       "done": false
     },
+    {
+      "day": 35,
+      "no": 344,
+      "en": "office",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈɑːfɪs/",
+      "th": "สำนักงาน",
+      "done": false
+    },
+    {
+      "day": 35,
+      "no": 345,
+      "en": "miss",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/mɪs/",
+      "th": "คิดถึง, พลาด",
+      "done": false
+    },
+    {
+      "day": 35,
+      "no": 346,
+      "en": "course",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/kɔːrs/",
+      "th": "หลักสูตร, คอร์ส",
+      "done": false
+    },
+    {
+      "day": 35,
+      "no": 347,
+      "en": "action",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈækʃn/",
+      "th": "การกระทำ",
+      "done": false
+    },
+    {
+      "day": 35,
+      "no": 348,
+      "en": "sea",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/siː/",
+      "th": "ทะเล",
+      "done": false
+    },
+    {
+      "day": 35,
+      "no": 349,
+      "en": "great",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ɡreɪt/",
+      "th": "ยอดเยี่ยม, ยิ่งใหญ่",
+      "done": false
+    },
+    {
+      "day": 35,
+      "no": 350,
+      "en": "baby",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈbeɪbi/",
+      "th": "ทารก",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 34,
       "no": 340,
@@ -102,37 +114,25 @@
       "ipa": "/nuː/",
       "th": "ใหม่",
       "done": false
-    }
-  ],
-  "review": [
+    },
     {
-      "day": 33,
-      "no": 322,
-      "en": "child",
-      "pos": "n.",
+      "day": 32,
+      "no": 318,
+      "en": "eight",
+      "pos": "num.",
       "level": "A1",
-      "ipa": "/tʃaɪld/",
-      "th": "เด็ก",
+      "ipa": "/eɪt/",
+      "th": "แปด",
       "done": false
     },
     {
-      "day": 31,
-      "no": 310,
-      "en": "bad",
-      "pos": "adj.",
+      "day": 28,
+      "no": 274,
+      "en": "routine",
+      "pos": "adj., n.",
       "level": "A1",
-      "ipa": "/bæd/",
-      "th": "ไม่ดี, เลว",
-      "done": false
-    },
-    {
-      "day": 27,
-      "no": 266,
-      "en": "improve",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/ɪmˈpruːv/",
-      "th": "ปรับปรุง, พัฒนา",
+      "ipa": "/ruːˈtiːn/",
+      "th": "กิจวัตร",
       "done": false
     }
   ]
