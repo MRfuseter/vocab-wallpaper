@@ -1,78 +1,110 @@
 {
-  "day": 35,
+  "day": 36,
   "totalDays": 298,
-  "generatedAt": "2026-12-01T09:26:28.395Z",
+  "generatedAt": "2026-12-02T14:27:43.443Z",
   "words": [
     {
-      "day": 35,
-      "no": 341,
-      "en": "this",
-      "pos": "adv., det., pron.",
+      "day": 36,
+      "no": 351,
+      "en": "door",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ðɪs/",
-      "th": "นี่, นี้",
+      "ipa": "/dɔːr/",
+      "th": "ประตู",
       "done": false
     },
     {
-      "day": 35,
-      "no": 342,
-      "en": "remember",
+      "day": 36,
+      "no": 352,
+      "en": "hope",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/həʊp/",
+      "th": "ความหวัง; หวัง",
+      "done": false
+    },
+    {
+      "day": 36,
+      "no": 353,
+      "en": "discuss",
       "pos": "v.",
       "level": "A1",
-      "ipa": "/rɪˈmembər/",
-      "th": "จำ",
+      "ipa": "/dɪˈskʌs/",
+      "th": "อภิปราย, พูดคุย",
       "done": false
     },
     {
-      "day": 35,
-      "no": 343,
-      "en": "fat",
-      "pos": "adj., n.",
+      "day": 36,
+      "no": 354,
+      "en": "perfect",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/fæt/",
-      "th": "อ้วน; ไขมัน",
+      "ipa": "/ˈpɜːrfɪkt/",
+      "th": "สมบูรณ์แบบ",
       "done": false
     },
     {
-      "day": 35,
-      "no": 344,
-      "en": "office",
+      "day": 36,
+      "no": 355,
+      "en": "quick",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/kwɪk/",
+      "th": "เร็ว",
+      "done": false
+    },
+    {
+      "day": 36,
+      "no": 356,
+      "en": "result",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/rɪˈzʌlt/",
+      "th": "ผลลัพธ์",
+      "done": false
+    },
+    {
+      "day": 36,
+      "no": 357,
+      "en": "close",
+      "pos": "adj., adv., n., v.",
+      "level": "A1",
+      "ipa": "/kləʊs/",
+      "th": "ใกล้; ปิด",
+      "done": false
+    },
+    {
+      "day": 36,
+      "no": 358,
+      "en": "beach",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈɑːfɪs/",
-      "th": "สำนักงาน",
+      "ipa": "/biːtʃ/",
+      "th": "ชายหาด",
       "done": false
     },
     {
-      "day": 35,
-      "no": 345,
-      "en": "miss",
-      "pos": "v.",
+      "day": 36,
+      "no": 359,
+      "en": "real",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/mɪs/",
-      "th": "คิดถึง, พลาด",
+      "ipa": "/ˈriːəl/",
+      "th": "จริง",
       "done": false
     },
     {
-      "day": 35,
-      "no": 346,
-      "en": "course",
+      "day": 36,
+      "no": 360,
+      "en": "difference",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/kɔːrs/",
-      "th": "หลักสูตร, คอร์ส",
+      "ipa": "/ˈdɪfrəns/",
+      "th": "ความแตกต่าง",
       "done": false
-    },
-    {
-      "day": 35,
-      "no": 347,
-      "en": "action",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈækʃn/",
-      "th": "การกระทำ",
-      "done": false
-    },
+    }
+  ],
+  "review": [
     {
       "day": 35,
       "no": 348,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 35,
-      "no": 349,
-      "en": "great",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ɡreɪt/",
-      "th": "ยอดเยี่ยม, ยิ่งใหญ่",
-      "done": false
-    },
-    {
-      "day": 35,
-      "no": 350,
-      "en": "baby",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbeɪbi/",
-      "th": "ทารก",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 34,
-      "no": 340,
-      "en": "new",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/nuː/",
-      "th": "ใหม่",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 318,
-      "en": "eight",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/eɪt/",
-      "th": "แปด",
-      "done": false
-    },
-    {
-      "day": 28,
-      "no": 274,
-      "en": "routine",
+      "day": 33,
+      "no": 326,
+      "en": "future",
       "pos": "adj., n.",
       "level": "A1",
-      "ipa": "/ruːˈtiːn/",
-      "th": "กิจวัตร",
+      "ipa": "/ˈfjuːtʃər/",
+      "th": "อนาคต",
+      "done": false
+    },
+    {
+      "day": 29,
+      "no": 282,
+      "en": "in",
+      "pos": "adv., prep.",
+      "level": "A1",
+      "ipa": "/ɪn/",
+      "th": "ใน",
       "done": false
     }
   ]
