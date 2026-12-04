@@ -1,18 +1,110 @@
 {
-  "day": 38,
+  "day": 39,
   "totalDays": 298,
-  "generatedAt": "2026-12-03T20:40:25.858Z",
+  "generatedAt": "2026-12-04T23:56:31.233Z",
   "words": [
     {
-      "day": 38,
-      "no": 371,
-      "en": "son",
-      "pos": "n.",
+      "day": 39,
+      "no": 381,
+      "en": "now",
+      "pos": "adv., conj.",
       "level": "A1",
-      "ipa": "/sʌn/",
-      "th": "ลูกชาย",
+      "ipa": "/naʊ/",
+      "th": "ตอนนี้",
       "done": false
     },
+    {
+      "day": 39,
+      "no": 382,
+      "en": "pig",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/pɪɡ/",
+      "th": "หมู",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 383,
+      "en": "more",
+      "pos": "adv., det., pron.",
+      "level": "A1",
+      "ipa": "/mɔːr/",
+      "th": "มากกว่า",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 384,
+      "en": "long",
+      "pos": "adj., adv.",
+      "level": "A1",
+      "ipa": "/lɔːŋ/",
+      "th": "ยาว, นาน",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 385,
+      "en": "apartment",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/əˈpɑːrtmənt/",
+      "th": "อพาร์ตเมนต์",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 386,
+      "en": "past",
+      "pos": "adj., adv., n., prep.",
+      "level": "A1",
+      "ipa": "/pæst/",
+      "th": "อดีต; ผ่านไป",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 387,
+      "en": "boat",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/bəʊt/",
+      "th": "เรือ",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 388,
+      "en": "section",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈsekʃn/",
+      "th": "ส่วน",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 389,
+      "en": "he",
+      "pos": "pron.",
+      "level": "A1",
+      "ipa": "/hi/",
+      "th": "เขา (ผู้ชาย)",
+      "done": false
+    },
+    {
+      "day": 39,
+      "no": 390,
+      "en": "tomato",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/təˈmeɪtəʊ/",
+      "th": "มะเขือเทศ",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 38,
       "no": 372,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 38,
-      "no": 373,
-      "en": "agree",
-      "pos": "v.",
+      "day": 36,
+      "no": 360,
+      "en": "difference",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/əˈɡriː/",
-      "th": "เห็นด้วย",
+      "ipa": "/ˈdɪfrəns/",
+      "th": "ความแตกต่าง",
       "done": false
     },
     {
-      "day": 38,
-      "no": 374,
-      "en": "write",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/raɪt/",
-      "th": "เขียน",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 375,
-      "en": "study",
+      "day": 32,
+      "no": 316,
+      "en": "cut",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/ˈstʌdi/",
-      "th": "การศึกษา; เรียน",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 376,
-      "en": "soon",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/suːn/",
-      "th": "เร็วๆ นี้",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 377,
-      "en": "kilometre",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/kɪˈlɑːmɪtər/",
-      "th": "กิโลเมตร",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 378,
-      "en": "customer",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈkʌstəmər/",
-      "th": "ลูกค้า",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 379,
-      "en": "bus",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/bʌs/",
-      "th": "รถเมล์, รถบัส",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 380,
-      "en": "interesting",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈɪntrəstɪŋ/",
-      "th": "น่าสนใจ",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 37,
-      "no": 364,
-      "en": "Thursday",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈθɜːrzdeɪ/",
-      "th": "วันพฤหัสบดี",
-      "done": false
-    },
-    {
-      "day": 35,
-      "no": 342,
-      "en": "remember",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/rɪˈmembər/",
-      "th": "จำ",
-      "done": false
-    },
-    {
-      "day": 31,
-      "no": 308,
-      "en": "negative",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/ˈneɡətɪv/",
-      "th": "ทางลบ",
+      "ipa": "/kʌt/",
+      "th": "การตัด, แผล; ตัด",
       "done": false
     }
   ]
