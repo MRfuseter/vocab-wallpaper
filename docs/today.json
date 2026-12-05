@@ -1,98 +1,110 @@
 {
-  "day": 39,
+  "day": 40,
   "totalDays": 298,
-  "generatedAt": "2026-12-05T02:31:15.894Z",
+  "generatedAt": "2026-12-05T23:15:59.920Z",
   "words": [
     {
-      "day": 39,
-      "no": 381,
-      "en": "now",
-      "pos": "adv., conj.",
-      "level": "A1",
-      "ipa": "/naʊ/",
-      "th": "ตอนนี้",
-      "done": false
-    },
-    {
-      "day": 39,
-      "no": 382,
-      "en": "pig",
+      "day": 40,
+      "no": 391,
+      "en": "opinion",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/pɪɡ/",
-      "th": "หมู",
+      "ipa": "/əˈpɪnjən/",
+      "th": "ความคิดเห็น",
       "done": false
     },
     {
-      "day": 39,
-      "no": 383,
-      "en": "more",
-      "pos": "adv., det., pron.",
-      "level": "A1",
-      "ipa": "/mɔːr/",
-      "th": "มากกว่า",
-      "done": false
-    },
-    {
-      "day": 39,
-      "no": 384,
-      "en": "long",
-      "pos": "adj., adv.",
-      "level": "A1",
-      "ipa": "/lɔːŋ/",
-      "th": "ยาว, นาน",
-      "done": false
-    },
-    {
-      "day": 39,
-      "no": 385,
-      "en": "apartment",
+      "day": 40,
+      "no": 392,
+      "en": "butter",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/əˈpɑːrtmənt/",
-      "th": "อพาร์ตเมนต์",
+      "ipa": "/ˈbʌtər/",
+      "th": "เนย",
       "done": false
     },
     {
-      "day": 39,
-      "no": 386,
-      "en": "past",
-      "pos": "adj., adv., n., prep.",
+      "day": 40,
+      "no": 393,
+      "en": "feel",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/pæst/",
-      "th": "อดีต; ผ่านไป",
+      "ipa": "/fiːl/",
+      "th": "รู้สึก",
       "done": false
     },
     {
-      "day": 39,
-      "no": 387,
-      "en": "boat",
+      "day": 40,
+      "no": 394,
+      "en": "easy",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈiːzi/",
+      "th": "ง่าย",
+      "done": false
+    },
+    {
+      "day": 40,
+      "no": 395,
+      "en": "tell",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/tel/",
+      "th": "บอก, เล่า",
+      "done": false
+    },
+    {
+      "day": 40,
+      "no": 396,
+      "en": "listen",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/ˈlɪsn/",
+      "th": "ฟัง",
+      "done": false
+    },
+    {
+      "day": 40,
+      "no": 397,
+      "en": "toilet",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/bəʊt/",
-      "th": "เรือ",
+      "ipa": "/ˈtɔɪlət/",
+      "th": "ห้องน้ำ, ชักโครก",
       "done": false
     },
     {
-      "day": 39,
-      "no": 388,
-      "en": "section",
+      "day": 40,
+      "no": 398,
+      "en": "star",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/stɑːr/",
+      "th": "ดาว, ดารา",
+      "done": false
+    },
+    {
+      "day": 40,
+      "no": 399,
+      "en": "nineteen",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/ˌnaɪnˈtiːn/",
+      "th": "สิบเก้า",
+      "done": false
+    },
+    {
+      "day": 40,
+      "no": 400,
+      "en": "morning",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈsekʃn/",
-      "th": "ส่วน",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "th": "ตอนเช้า",
       "done": false
-    },
-    {
-      "day": 39,
-      "no": 389,
-      "en": "he",
-      "pos": "pron.",
-      "level": "A1",
-      "ipa": "/hi/",
-      "th": "เขา (ผู้ชาย)",
-      "done": false
-    },
+    }
+  ],
+  "review": [
     {
       "day": 39,
       "no": 390,
@@ -102,37 +114,25 @@
       "ipa": "/təˈmeɪtəʊ/",
       "th": "มะเขือเทศ",
       "done": false
-    }
-  ],
-  "review": [
+    },
     {
-      "day": 38,
-      "no": 372,
-      "en": "shoe",
-      "pos": "n.",
+      "day": 37,
+      "no": 368,
+      "en": "angry",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/ʃuː/",
-      "th": "รองเท้า",
+      "ipa": "/ˈæŋɡri/",
+      "th": "โกรธ",
       "done": false
     },
     {
-      "day": 36,
-      "no": 360,
-      "en": "difference",
+      "day": 33,
+      "no": 324,
+      "en": "word",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈdɪfrəns/",
-      "th": "ความแตกต่าง",
-      "done": false
-    },
-    {
-      "day": 32,
-      "no": 316,
-      "en": "cut",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/kʌt/",
-      "th": "การตัด, แผล; ตัด",
+      "ipa": "/wɜːrd/",
+      "th": "คำ",
       "done": false
     }
   ]
