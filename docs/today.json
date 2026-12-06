@@ -1,78 +1,110 @@
 {
-  "day": 40,
+  "day": 41,
   "totalDays": 298,
-  "generatedAt": "2026-12-06T01:46:37.787Z",
+  "generatedAt": "2026-12-06T23:24:18.968Z",
   "words": [
     {
-      "day": 40,
-      "no": 391,
-      "en": "opinion",
-      "pos": "n.",
+      "day": 41,
+      "no": 401,
+      "en": "dear",
+      "pos": "adj., excl.",
       "level": "A1",
-      "ipa": "/əˈpɪnjən/",
-      "th": "ความคิดเห็น",
+      "ipa": "/dɪr/",
+      "th": "ที่รัก, เรียน (ขึ้นต้นจดหมาย)",
       "done": false
     },
     {
-      "day": 40,
-      "no": 392,
-      "en": "butter",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbʌtər/",
-      "th": "เนย",
-      "done": false
-    },
-    {
-      "day": 40,
-      "no": 393,
-      "en": "feel",
+      "day": 41,
+      "no": 402,
+      "en": "snow",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/fiːl/",
-      "th": "รู้สึก",
+      "ipa": "/snəʊ/",
+      "th": "หิมะ; หิมะตก",
       "done": false
     },
     {
-      "day": 40,
-      "no": 394,
-      "en": "easy",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈiːzi/",
-      "th": "ง่าย",
-      "done": false
-    },
-    {
-      "day": 40,
-      "no": 395,
-      "en": "tell",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/tel/",
-      "th": "บอก, เล่า",
-      "done": false
-    },
-    {
-      "day": 40,
-      "no": 396,
-      "en": "listen",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/ˈlɪsn/",
-      "th": "ฟัง",
-      "done": false
-    },
-    {
-      "day": 40,
-      "no": 397,
-      "en": "toilet",
+      "day": 41,
+      "no": 403,
+      "en": "painting",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈtɔɪlət/",
-      "th": "ห้องน้ำ, ชักโครก",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "th": "ภาพวาด",
       "done": false
     },
+    {
+      "day": 41,
+      "no": 404,
+      "en": "that",
+      "pos": "adv., conj., det., pron.",
+      "level": "A1",
+      "ipa": "/ðæt/",
+      "th": "นั่น, ว่า, ที่",
+      "done": false
+    },
+    {
+      "day": 41,
+      "no": 405,
+      "en": "grandfather",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈɡrænfɑːðər/",
+      "th": "ปู่, ตา",
+      "done": false
+    },
+    {
+      "day": 41,
+      "no": 406,
+      "en": "dangerous",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈdeɪndʒərəs/",
+      "th": "อันตราย",
+      "done": false
+    },
+    {
+      "day": 41,
+      "no": 407,
+      "en": "their",
+      "pos": "det.",
+      "level": "A1",
+      "ipa": "/ðer/",
+      "th": "ของพวกเขา",
+      "done": false
+    },
+    {
+      "day": 41,
+      "no": 408,
+      "en": "skill",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/skɪl/",
+      "th": "ทักษะ",
+      "done": false
+    },
+    {
+      "day": 41,
+      "no": 409,
+      "en": "journey",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈdʒɜːrni/",
+      "th": "การเดินทาง",
+      "done": false
+    },
+    {
+      "day": 41,
+      "no": 410,
+      "en": "fantastic",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/fænˈtæstɪk/",
+      "th": "ยอดเยี่ยม",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 40,
       "no": 398,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 40,
-      "no": 399,
-      "en": "nineteen",
-      "pos": "num.",
+      "day": 38,
+      "no": 376,
+      "en": "soon",
+      "pos": "adv.",
       "level": "A1",
-      "ipa": "/ˌnaɪnˈtiːn/",
-      "th": "สิบเก้า",
+      "ipa": "/suːn/",
+      "th": "เร็วๆ นี้",
       "done": false
     },
     {
-      "day": 40,
-      "no": 400,
-      "en": "morning",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈmɔːrnɪŋ/",
-      "th": "ตอนเช้า",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 39,
-      "no": 390,
-      "en": "tomato",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/təˈmeɪtəʊ/",
-      "th": "มะเขือเทศ",
-      "done": false
-    },
-    {
-      "day": 37,
-      "no": 368,
-      "en": "angry",
+      "day": 34,
+      "no": 332,
+      "en": "tall",
       "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈæŋɡri/",
-      "th": "โกรธ",
-      "done": false
-    },
-    {
-      "day": 33,
-      "no": 324,
-      "en": "word",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/wɜːrd/",
-      "th": "คำ",
+      "ipa": "/tɔːl/",
+      "th": "สูง",
       "done": false
     }
   ]
