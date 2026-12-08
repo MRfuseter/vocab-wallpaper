@@ -1,58 +1,110 @@
 {
-  "day": 41,
+  "day": 42,
   "totalDays": 298,
-  "generatedAt": "2026-12-07T01:55:58.554Z",
+  "generatedAt": "2026-12-08T05:41:49.162Z",
   "words": [
     {
-      "day": 41,
-      "no": 401,
-      "en": "dear",
-      "pos": "adj., excl.",
+      "day": 42,
+      "no": 411,
+      "en": "thank",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/dɪr/",
-      "th": "ที่รัก, เรียน (ขึ้นต้นจดหมาย)",
+      "ipa": "/θæŋk/",
+      "th": "ขอบคุณ",
       "done": false
     },
     {
-      "day": 41,
-      "no": 402,
-      "en": "snow",
+      "day": 42,
+      "no": 412,
+      "en": "travel",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/snəʊ/",
-      "th": "หิมะ; หิมะตก",
+      "ipa": "/ˈtrævl/",
+      "th": "การเดินทาง; เดินทาง",
       "done": false
     },
     {
-      "day": 41,
-      "no": 403,
-      "en": "painting",
+      "day": 42,
+      "no": 413,
+      "en": "head",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/hed/",
+      "th": "หัว; มุ่งหน้าไป",
+      "done": false
+    },
+    {
+      "day": 42,
+      "no": 414,
+      "en": "radio",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈpeɪntɪŋ/",
-      "th": "ภาพวาด",
+      "ipa": "/ˈreɪdiəʊ/",
+      "th": "วิทยุ",
       "done": false
     },
     {
-      "day": 41,
-      "no": 404,
-      "en": "that",
-      "pos": "adv., conj., det., pron.",
-      "level": "A1",
-      "ipa": "/ðæt/",
-      "th": "นั่น, ว่า, ที่",
-      "done": false
-    },
-    {
-      "day": 41,
-      "no": 405,
-      "en": "grandfather",
+      "day": 42,
+      "no": 415,
+      "en": "shopping",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈɡrænfɑːðər/",
-      "th": "ปู่, ตา",
+      "ipa": "/ˈʃɑːpɪŋ/",
+      "th": "การซื้อของ",
       "done": false
     },
+    {
+      "day": 42,
+      "no": 416,
+      "en": "include",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/ɪnˈkluːd/",
+      "th": "รวม",
+      "done": false
+    },
+    {
+      "day": 42,
+      "no": 417,
+      "en": "flower",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈflaʊər/",
+      "th": "ดอกไม้",
+      "done": false
+    },
+    {
+      "day": 42,
+      "no": 418,
+      "en": "next to",
+      "pos": "prep.",
+      "level": "A1",
+      "ipa": "/ˈnekst tə/",
+      "th": "ข้างๆ",
+      "done": false
+    },
+    {
+      "day": 42,
+      "no": 419,
+      "en": "fall",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/fɔːl/",
+      "th": "การตก, ฤดูใบไม้ร่วง; ตก, ล้ม",
+      "done": false
+    },
+    {
+      "day": 42,
+      "no": 420,
+      "en": "film",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/fɪlm/",
+      "th": "ภาพยนตร์; ถ่ายทำ",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 41,
       "no": 406,
@@ -64,75 +116,23 @@
       "done": false
     },
     {
-      "day": 41,
-      "no": 407,
-      "en": "their",
-      "pos": "det.",
+      "day": 39,
+      "no": 384,
+      "en": "long",
+      "pos": "adj., adv.",
       "level": "A1",
-      "ipa": "/ðer/",
-      "th": "ของพวกเขา",
+      "ipa": "/lɔːŋ/",
+      "th": "ยาว, นาน",
       "done": false
     },
     {
-      "day": 41,
-      "no": 408,
-      "en": "skill",
+      "day": 35,
+      "no": 350,
+      "en": "baby",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/skɪl/",
-      "th": "ทักษะ",
-      "done": false
-    },
-    {
-      "day": 41,
-      "no": 409,
-      "en": "journey",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈdʒɜːrni/",
-      "th": "การเดินทาง",
-      "done": false
-    },
-    {
-      "day": 41,
-      "no": 410,
-      "en": "fantastic",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/fænˈtæstɪk/",
-      "th": "ยอดเยี่ยม",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 40,
-      "no": 398,
-      "en": "star",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/stɑːr/",
-      "th": "ดาว, ดารา",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 376,
-      "en": "soon",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/suːn/",
-      "th": "เร็วๆ นี้",
-      "done": false
-    },
-    {
-      "day": 34,
-      "no": 332,
-      "en": "tall",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/tɔːl/",
-      "th": "สูง",
+      "ipa": "/ˈbeɪbi/",
+      "th": "ทารก",
       "done": false
     }
   ]
