@@ -1,38 +1,110 @@
 {
-  "day": 42,
+  "day": 43,
   "totalDays": 298,
-  "generatedAt": "2026-12-08T06:47:22.499Z",
+  "generatedAt": "2026-12-09T02:38:38.685Z",
   "words": [
     {
-      "day": 42,
-      "no": 411,
-      "en": "thank",
+      "day": 43,
+      "no": 421,
+      "en": "up",
+      "pos": "adv., prep.",
+      "level": "A1",
+      "ipa": "/ʌp/",
+      "th": "ขึ้น",
+      "done": false
+    },
+    {
+      "day": 43,
+      "no": 422,
+      "en": "carry",
       "pos": "v.",
       "level": "A1",
-      "ipa": "/θæŋk/",
-      "th": "ขอบคุณ",
+      "ipa": "/ˈkæri/",
+      "th": "ถือ, แบก",
       "done": false
     },
     {
-      "day": 42,
-      "no": 412,
-      "en": "travel",
-      "pos": "n., v.",
+      "day": 43,
+      "no": 423,
+      "en": "space",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈtrævl/",
-      "th": "การเดินทาง; เดินทาง",
+      "ipa": "/speɪs/",
+      "th": "พื้นที่, อวกาศ",
       "done": false
     },
     {
-      "day": 42,
-      "no": 413,
-      "en": "head",
-      "pos": "n., v.",
+      "day": 43,
+      "no": 424,
+      "en": "correct",
+      "pos": "adj., v.",
       "level": "A1",
-      "ipa": "/hed/",
-      "th": "หัว; มุ่งหน้าไป",
+      "ipa": "/kəˈrekt/",
+      "th": "ถูกต้อง; แก้ไข",
       "done": false
     },
+    {
+      "day": 43,
+      "no": 425,
+      "en": "false",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/fɔːls/",
+      "th": "ผิด, ไม่จริง",
+      "done": false
+    },
+    {
+      "day": 43,
+      "no": 426,
+      "en": "near",
+      "pos": "adj., adv., prep.",
+      "level": "A1",
+      "ipa": "/nɪr/",
+      "th": "ใกล้",
+      "done": false
+    },
+    {
+      "day": 43,
+      "no": 427,
+      "en": "them",
+      "pos": "pron.",
+      "level": "A1",
+      "ipa": "/ðəm/",
+      "th": "พวกเขา (กรรม)",
+      "done": false
+    },
+    {
+      "day": 43,
+      "no": 428,
+      "en": "happy",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈhæpi/",
+      "th": "มีความสุข",
+      "done": false
+    },
+    {
+      "day": 43,
+      "no": 429,
+      "en": "look",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/lʊk/",
+      "th": "ดู, มอง",
+      "done": false
+    },
+    {
+      "day": 43,
+      "no": 430,
+      "en": "know",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/nəʊ/",
+      "th": "รู้",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 42,
       "no": 414,
@@ -44,95 +116,23 @@
       "done": false
     },
     {
-      "day": 42,
-      "no": 415,
-      "en": "shopping",
+      "day": 40,
+      "no": 392,
+      "en": "butter",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈʃɑːpɪŋ/",
-      "th": "การซื้อของ",
+      "ipa": "/ˈbʌtər/",
+      "th": "เนย",
       "done": false
     },
     {
-      "day": 42,
-      "no": 416,
-      "en": "include",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/ɪnˈkluːd/",
-      "th": "รวม",
-      "done": false
-    },
-    {
-      "day": 42,
-      "no": 417,
-      "en": "flower",
+      "day": 36,
+      "no": 358,
+      "en": "beach",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈflaʊər/",
-      "th": "ดอกไม้",
-      "done": false
-    },
-    {
-      "day": 42,
-      "no": 418,
-      "en": "next to",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/ˈnekst tə/",
-      "th": "ข้างๆ",
-      "done": false
-    },
-    {
-      "day": 42,
-      "no": 419,
-      "en": "fall",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/fɔːl/",
-      "th": "การตก, ฤดูใบไม้ร่วง; ตก, ล้ม",
-      "done": false
-    },
-    {
-      "day": 42,
-      "no": 420,
-      "en": "film",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/fɪlm/",
-      "th": "ภาพยนตร์; ถ่ายทำ",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 41,
-      "no": 406,
-      "en": "dangerous",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈdeɪndʒərəs/",
-      "th": "อันตราย",
-      "done": false
-    },
-    {
-      "day": 39,
-      "no": 384,
-      "en": "long",
-      "pos": "adj., adv.",
-      "level": "A1",
-      "ipa": "/lɔːŋ/",
-      "th": "ยาว, นาน",
-      "done": false
-    },
-    {
-      "day": 35,
-      "no": 350,
-      "en": "baby",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbeɪbi/",
-      "th": "ทารก",
+      "ipa": "/biːtʃ/",
+      "th": "ชายหาด",
       "done": false
     }
   ]
