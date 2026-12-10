@@ -1,18 +1,110 @@
 {
-  "day": 43,
+  "day": 44,
   "totalDays": 298,
-  "generatedAt": "2026-12-09T04:52:29.978Z",
+  "generatedAt": "2026-12-10T06:53:49.565Z",
   "words": [
     {
-      "day": 43,
-      "no": 421,
-      "en": "up",
-      "pos": "adv., prep.",
+      "day": 44,
+      "no": 431,
+      "en": "keep",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/ʌp/",
-      "th": "ขึ้น",
+      "ipa": "/kiːp/",
+      "th": "เก็บ, รักษา",
       "done": false
     },
+    {
+      "day": 44,
+      "no": 432,
+      "en": "chart",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/tʃɑːrt/",
+      "th": "แผนภูมิ",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 433,
+      "en": "stop",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/stɑːp/",
+      "th": "หยุด; ป้าย (รถเมล์)",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 434,
+      "en": "dictionary",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈdɪkʃəneri/",
+      "th": "พจนานุกรม",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 435,
+      "en": "to",
+      "pos": "inf., prep.",
+      "level": "A1",
+      "ipa": "/tə/",
+      "th": "ไปยัง, เพื่อ",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 436,
+      "en": "success",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/səkˈses/",
+      "th": "ความสำเร็จ",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 437,
+      "en": "name",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/neɪm/",
+      "th": "ชื่อ; ตั้งชื่อ",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 438,
+      "en": "cold",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/kəʊld/",
+      "th": "หนาว, เย็น; หวัด",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 439,
+      "en": "free",
+      "pos": "adj., adv., v.",
+      "level": "A1",
+      "ipa": "/friː/",
+      "th": "ฟรี, อิสระ; ปล่อย",
+      "done": false
+    },
+    {
+      "day": 44,
+      "no": 440,
+      "en": "bed",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/bed/",
+      "th": "เตียง",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 43,
       "no": 422,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 43,
-      "no": 423,
-      "en": "space",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/speɪs/",
-      "th": "พื้นที่, อวกาศ",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 424,
-      "en": "correct",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/kəˈrekt/",
-      "th": "ถูกต้อง; แก้ไข",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 425,
-      "en": "false",
+      "day": 41,
+      "no": 410,
+      "en": "fantastic",
       "pos": "adj.",
       "level": "A1",
-      "ipa": "/fɔːls/",
-      "th": "ผิด, ไม่จริง",
+      "ipa": "/fænˈtæstɪk/",
+      "th": "ยอดเยี่ยม",
       "done": false
     },
     {
-      "day": 43,
-      "no": 426,
-      "en": "near",
-      "pos": "adj., adv., prep.",
-      "level": "A1",
-      "ipa": "/nɪr/",
-      "th": "ใกล้",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 427,
-      "en": "them",
+      "day": 37,
+      "no": 366,
+      "en": "everybody",
       "pos": "pron.",
       "level": "A1",
-      "ipa": "/ðəm/",
-      "th": "พวกเขา (กรรม)",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 428,
-      "en": "happy",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈhæpi/",
-      "th": "มีความสุข",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 429,
-      "en": "look",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/lʊk/",
-      "th": "ดู, มอง",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 430,
-      "en": "know",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/nəʊ/",
-      "th": "รู้",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 42,
-      "no": 414,
-      "en": "radio",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈreɪdiəʊ/",
-      "th": "วิทยุ",
-      "done": false
-    },
-    {
-      "day": 40,
-      "no": 392,
-      "en": "butter",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbʌtər/",
-      "th": "เนย",
-      "done": false
-    },
-    {
-      "day": 36,
-      "no": 358,
-      "en": "beach",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/biːtʃ/",
-      "th": "ชายหาด",
+      "ipa": "/ˈevribɑːdi/",
+      "th": "ทุกคน",
       "done": false
     }
   ]
