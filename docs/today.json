@@ -1,78 +1,110 @@
 {
-  "day": 45,
+  "day": 46,
   "totalDays": 298,
-  "generatedAt": "2026-12-11T10:22:50.965Z",
+  "generatedAt": "2026-12-12T08:47:06.881Z",
   "words": [
     {
-      "day": 45,
-      "no": 441,
-      "en": "money",
+      "day": 46,
+      "no": 451,
+      "en": "Monday",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈmʌni/",
-      "th": "เงิน",
+      "ipa": "/ˈmʌndeɪ/",
+      "th": "วันจันทร์",
       "done": false
     },
     {
-      "day": 45,
-      "no": 442,
-      "en": "supermarket",
+      "day": 46,
+      "no": 452,
+      "en": "aunt",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈsuːpərmɑːrkɪt/",
-      "th": "ซูเปอร์มาร์เก็ต",
+      "ipa": "/ænt/",
+      "th": "ป้า, น้า, อา (หญิง)",
       "done": false
     },
     {
-      "day": 45,
-      "no": 443,
-      "en": "under",
-      "pos": "adv., prep.",
-      "level": "A1",
-      "ipa": "/ˈʌndər/",
-      "th": "ใต้",
-      "done": false
-    },
-    {
-      "day": 45,
-      "no": 444,
-      "en": "ask",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/æsk/",
-      "th": "ถาม, ขอ",
-      "done": false
-    },
-    {
-      "day": 45,
-      "no": 445,
-      "en": "floor",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/flɔːr/",
-      "th": "พื้น, ชั้น",
-      "done": false
-    },
-    {
-      "day": 45,
-      "no": 446,
-      "en": "million",
+      "day": 46,
+      "no": 453,
+      "en": "ninety",
       "pos": "num.",
       "level": "A1",
-      "ipa": "/ˈmɪljən/",
-      "th": "ล้าน",
+      "ipa": "/ˈnaɪnti/",
+      "th": "เก้าสิบ",
       "done": false
     },
     {
-      "day": 45,
-      "no": 447,
-      "en": "beer",
-      "pos": "n.",
+      "day": 46,
+      "no": 454,
+      "en": "eat",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/bɪr/",
-      "th": "เบียร์",
+      "ipa": "/iːt/",
+      "th": "กิน",
       "done": false
     },
+    {
+      "day": 46,
+      "no": 455,
+      "en": "wonderful",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈwʌndərfl/",
+      "th": "วิเศษ",
+      "done": false
+    },
+    {
+      "day": 46,
+      "no": 456,
+      "en": "born",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/bɔːrn/",
+      "th": "เกิด",
+      "done": false
+    },
+    {
+      "day": 46,
+      "no": 457,
+      "en": "idea",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/aɪˈdiːə/",
+      "th": "ความคิด, ไอเดีย",
+      "done": false
+    },
+    {
+      "day": 46,
+      "no": 458,
+      "en": "city",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈsɪti/",
+      "th": "เมือง",
+      "done": false
+    },
+    {
+      "day": 46,
+      "no": 459,
+      "en": "boy",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/bɔɪ/",
+      "th": "เด็กผู้ชาย",
+      "done": false
+    },
+    {
+      "day": 46,
+      "no": 460,
+      "en": "song",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/sɔːŋ/",
+      "th": "เพลง",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 45,
       "no": 448,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 45,
-      "no": 449,
-      "en": "movie",
-      "pos": "n.",
+      "day": 43,
+      "no": 426,
+      "en": "near",
+      "pos": "adj., adv., prep.",
       "level": "A1",
-      "ipa": "/ˈmuːvi/",
-      "th": "ภาพยนตร์",
+      "ipa": "/nɪr/",
+      "th": "ใกล้",
       "done": false
     },
     {
-      "day": 45,
-      "no": 450,
-      "en": "job",
+      "day": 39,
+      "no": 382,
+      "en": "pig",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/dʒɑːb/",
-      "th": "งาน",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 44,
-      "no": 440,
-      "en": "bed",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/bed/",
-      "th": "เตียง",
-      "done": false
-    },
-    {
-      "day": 42,
-      "no": 418,
-      "en": "next to",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/ˈnekst tə/",
-      "th": "ข้างๆ",
-      "done": false
-    },
-    {
-      "day": 38,
-      "no": 374,
-      "en": "write",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/raɪt/",
-      "th": "เขียน",
+      "ipa": "/pɪɡ/",
+      "th": "หมู",
       "done": false
     }
   ]
