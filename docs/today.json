@@ -1,58 +1,110 @@
 {
-  "day": 46,
+  "day": 47,
   "totalDays": 298,
-  "generatedAt": "2026-12-12T10:35:56.050Z",
+  "generatedAt": "2026-12-13T06:51:46.080Z",
   "words": [
     {
-      "day": 46,
-      "no": 451,
-      "en": "Monday",
-      "pos": "n.",
+      "day": 47,
+      "no": 461,
+      "en": "your",
+      "pos": "det.",
       "level": "A1",
-      "ipa": "/ˈmʌndeɪ/",
-      "th": "วันจันทร์",
+      "ipa": "/jʊr/",
+      "th": "ของคุณ",
       "done": false
     },
     {
-      "day": 46,
-      "no": 452,
-      "en": "aunt",
-      "pos": "n.",
+      "day": 47,
+      "no": 462,
+      "en": "him",
+      "pos": "pron.",
       "level": "A1",
-      "ipa": "/ænt/",
-      "th": "ป้า, น้า, อา (หญิง)",
+      "ipa": "/hɪm/",
+      "th": "เขา (กรรม)",
       "done": false
     },
     {
-      "day": 46,
-      "no": 453,
-      "en": "ninety",
+      "day": 47,
+      "no": 463,
+      "en": "egg",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/eɡ/",
+      "th": "ไข่",
+      "done": false
+    },
+    {
+      "day": 47,
+      "no": 464,
+      "en": "bread",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/bred/",
+      "th": "ขนมปัง",
+      "done": false
+    },
+    {
+      "day": 47,
+      "no": 465,
+      "en": "Saturday",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈsætərdeɪ/",
+      "th": "วันเสาร์",
+      "done": false
+    },
+    {
+      "day": 47,
+      "no": 466,
+      "en": "TV",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˌtiː ˈviː/",
+      "th": "ทีวี",
+      "done": false
+    },
+    {
+      "day": 47,
+      "no": 467,
+      "en": "wait",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/weɪt/",
+      "th": "รอ",
+      "done": false
+    },
+    {
+      "day": 47,
+      "no": 468,
+      "en": "flight",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/flaɪt/",
+      "th": "เที่ยวบิน",
+      "done": false
+    },
+    {
+      "day": 47,
+      "no": 469,
+      "en": "nine",
       "pos": "num.",
       "level": "A1",
-      "ipa": "/ˈnaɪnti/",
-      "th": "เก้าสิบ",
+      "ipa": "/naɪn/",
+      "th": "เก้า",
       "done": false
     },
     {
-      "day": 46,
-      "no": 454,
-      "en": "eat",
-      "pos": "v.",
+      "day": 47,
+      "no": 470,
+      "en": "and",
+      "pos": "conj.",
       "level": "A1",
-      "ipa": "/iːt/",
-      "th": "กิน",
+      "ipa": "/ənd/",
+      "th": "และ",
       "done": false
-    },
-    {
-      "day": 46,
-      "no": 455,
-      "en": "wonderful",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈwʌndərfl/",
-      "th": "วิเศษ",
-      "done": false
-    },
+    }
+  ],
+  "review": [
     {
       "day": 46,
       "no": 456,
@@ -64,75 +116,23 @@
       "done": false
     },
     {
-      "day": 46,
-      "no": 457,
-      "en": "idea",
+      "day": 44,
+      "no": 434,
+      "en": "dictionary",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/aɪˈdiːə/",
-      "th": "ความคิด, ไอเดีย",
+      "ipa": "/ˈdɪkʃəneri/",
+      "th": "พจนานุกรม",
       "done": false
     },
     {
-      "day": 46,
-      "no": 458,
-      "en": "city",
+      "day": 40,
+      "no": 400,
+      "en": "morning",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈsɪti/",
-      "th": "เมือง",
-      "done": false
-    },
-    {
-      "day": 46,
-      "no": 459,
-      "en": "boy",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/bɔɪ/",
-      "th": "เด็กผู้ชาย",
-      "done": false
-    },
-    {
-      "day": 46,
-      "no": 460,
-      "en": "song",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/sɔːŋ/",
-      "th": "เพลง",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 45,
-      "no": 448,
-      "en": "clean",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/kliːn/",
-      "th": "สะอาด; ทำความสะอาด",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 426,
-      "en": "near",
-      "pos": "adj., adv., prep.",
-      "level": "A1",
-      "ipa": "/nɪr/",
-      "th": "ใกล้",
-      "done": false
-    },
-    {
-      "day": 39,
-      "no": 382,
-      "en": "pig",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/pɪɡ/",
-      "th": "หมู",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "th": "ตอนเช้า",
       "done": false
     }
   ]
