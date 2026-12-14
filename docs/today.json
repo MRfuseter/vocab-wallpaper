@@ -1,38 +1,110 @@
 {
-  "day": 47,
+  "day": 48,
   "totalDays": 298,
-  "generatedAt": "2026-12-13T08:43:06.068Z",
+  "generatedAt": "2026-12-14T07:03:41.384Z",
   "words": [
     {
-      "day": 47,
-      "no": 461,
-      "en": "your",
-      "pos": "det.",
+      "day": 48,
+      "no": 471,
+      "en": "object",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/jʊr/",
-      "th": "ของคุณ",
+      "ipa": "/ˈɑːbdʒɪkt/",
+      "th": "วัตถุ; คัดค้าน",
       "done": false
     },
     {
-      "day": 47,
-      "no": 462,
-      "en": "him",
-      "pos": "pron.",
+      "day": 48,
+      "no": 472,
+      "en": "age",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/hɪm/",
-      "th": "เขา (กรรม)",
+      "ipa": "/eɪdʒ/",
+      "th": "อายุ, ยุค; แก่ลง",
       "done": false
     },
     {
-      "day": 47,
-      "no": 463,
-      "en": "egg",
+      "day": 48,
+      "no": 473,
+      "en": "cool",
+      "pos": "adj., v.",
+      "level": "A1",
+      "ipa": "/kuːl/",
+      "th": "เย็นสบาย, เท่",
+      "done": false
+    },
+    {
+      "day": 48,
+      "no": 474,
+      "en": "fine",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/faɪn/",
+      "th": "ดี, สบายดี; ค่าปรับ",
+      "done": false
+    },
+    {
+      "day": 48,
+      "no": 475,
+      "en": "jeans",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/eɡ/",
-      "th": "ไข่",
+      "ipa": "/dʒiːnz/",
+      "th": "กางเกงยีนส์",
       "done": false
     },
+    {
+      "day": 48,
+      "no": 476,
+      "en": "small",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/smɔːl/",
+      "th": "เล็ก",
+      "done": false
+    },
+    {
+      "day": 48,
+      "no": 477,
+      "en": "yes",
+      "pos": "excl.",
+      "level": "A1",
+      "ipa": "/jes/",
+      "th": "ใช่",
+      "done": false
+    },
+    {
+      "day": 48,
+      "no": 478,
+      "en": "large",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/lɑːrdʒ/",
+      "th": "ใหญ่",
+      "done": false
+    },
+    {
+      "day": 48,
+      "no": 479,
+      "en": "ice cream",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈaɪs kriːm/",
+      "th": "ไอศกรีม",
+      "done": false
+    },
+    {
+      "day": 48,
+      "no": 480,
+      "en": "there",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/ðer/",
+      "th": "ที่นั่น",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 47,
       "no": 464,
@@ -44,95 +116,23 @@
       "done": false
     },
     {
-      "day": 47,
-      "no": 465,
-      "en": "Saturday",
+      "day": 45,
+      "no": 442,
+      "en": "supermarket",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈsætərdeɪ/",
-      "th": "วันเสาร์",
+      "ipa": "/ˈsuːpərmɑːrkɪt/",
+      "th": "ซูเปอร์มาร์เก็ต",
       "done": false
     },
     {
-      "day": 47,
-      "no": 466,
-      "en": "TV",
+      "day": 41,
+      "no": 408,
+      "en": "skill",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˌtiː ˈviː/",
-      "th": "ทีวี",
-      "done": false
-    },
-    {
-      "day": 47,
-      "no": 467,
-      "en": "wait",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/weɪt/",
-      "th": "รอ",
-      "done": false
-    },
-    {
-      "day": 47,
-      "no": 468,
-      "en": "flight",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/flaɪt/",
-      "th": "เที่ยวบิน",
-      "done": false
-    },
-    {
-      "day": 47,
-      "no": 469,
-      "en": "nine",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/naɪn/",
-      "th": "เก้า",
-      "done": false
-    },
-    {
-      "day": 47,
-      "no": 470,
-      "en": "and",
-      "pos": "conj.",
-      "level": "A1",
-      "ipa": "/ənd/",
-      "th": "และ",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 46,
-      "no": 456,
-      "en": "born",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/bɔːrn/",
-      "th": "เกิด",
-      "done": false
-    },
-    {
-      "day": 44,
-      "no": 434,
-      "en": "dictionary",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈdɪkʃəneri/",
-      "th": "พจนานุกรม",
-      "done": false
-    },
-    {
-      "day": 40,
-      "no": 400,
-      "en": "morning",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈmɔːrnɪŋ/",
-      "th": "ตอนเช้า",
+      "ipa": "/skɪl/",
+      "th": "ทักษะ",
       "done": false
     }
   ]
