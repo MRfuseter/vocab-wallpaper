@@ -1,18 +1,110 @@
 {
-  "day": 48,
+  "day": 49,
   "totalDays": 298,
-  "generatedAt": "2026-12-14T09:00:15.709Z",
+  "generatedAt": "2026-12-15T13:19:03.723Z",
   "words": [
     {
-      "day": 48,
-      "no": 471,
-      "en": "object",
-      "pos": "n., v.",
+      "day": 49,
+      "no": 481,
+      "en": "mum",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈɑːbdʒɪkt/",
-      "th": "วัตถุ; คัดค้าน",
+      "ipa": "/mʌm/",
+      "th": "แม่",
       "done": false
     },
+    {
+      "day": 49,
+      "no": 482,
+      "en": "thirteen",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/ˌθɜːrˈtiːn/",
+      "th": "สิบสาม",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 483,
+      "en": "fish",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/fɪʃ/",
+      "th": "ปลา; ตกปลา",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 484,
+      "en": "always",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/ˈɔːlweɪz/",
+      "th": "เสมอ",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 485,
+      "en": "learn",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/lɜːrn/",
+      "th": "เรียนรู้",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 486,
+      "en": "pool",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/puːl/",
+      "th": "สระว่ายน้ำ",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 487,
+      "en": "sheep",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ʃiːp/",
+      "th": "แกะ",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 488,
+      "en": "sure",
+      "pos": "adj., adv.",
+      "level": "A1",
+      "ipa": "/ʃʊr/",
+      "th": "แน่ใจ",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 489,
+      "en": "light",
+      "pos": "adj., n., v.",
+      "level": "A1",
+      "ipa": "/laɪt/",
+      "th": "แสง; เบา; จุดไฟ",
+      "done": false
+    },
+    {
+      "day": 49,
+      "no": 490,
+      "en": "mistake",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/mɪˈsteɪk/",
+      "th": "ความผิดพลาด",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 48,
       "no": 472,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 48,
-      "no": 473,
-      "en": "cool",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/kuːl/",
-      "th": "เย็นสบาย, เท่",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 474,
-      "en": "fine",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/faɪn/",
-      "th": "ดี, สบายดี; ค่าปรับ",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 475,
-      "en": "jeans",
+      "day": 46,
+      "no": 460,
+      "en": "song",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/dʒiːnz/",
-      "th": "กางเกงยีนส์",
+      "ipa": "/sɔːŋ/",
+      "th": "เพลง",
       "done": false
     },
     {
-      "day": 48,
-      "no": 476,
-      "en": "small",
-      "pos": "adj.",
+      "day": 42,
+      "no": 416,
+      "en": "include",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/smɔːl/",
-      "th": "เล็ก",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 477,
-      "en": "yes",
-      "pos": "excl.",
-      "level": "A1",
-      "ipa": "/jes/",
-      "th": "ใช่",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 478,
-      "en": "large",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/lɑːrdʒ/",
-      "th": "ใหญ่",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 479,
-      "en": "ice cream",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈaɪs kriːm/",
-      "th": "ไอศกรีม",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 480,
-      "en": "there",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/ðer/",
-      "th": "ที่นั่น",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 47,
-      "no": 464,
-      "en": "bread",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/bred/",
-      "th": "ขนมปัง",
-      "done": false
-    },
-    {
-      "day": 45,
-      "no": 442,
-      "en": "supermarket",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈsuːpərmɑːrkɪt/",
-      "th": "ซูเปอร์มาร์เก็ต",
-      "done": false
-    },
-    {
-      "day": 41,
-      "no": 408,
-      "en": "skill",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/skɪl/",
-      "th": "ทักษะ",
+      "ipa": "/ɪnˈkluːd/",
+      "th": "รวม",
       "done": false
     }
   ]
