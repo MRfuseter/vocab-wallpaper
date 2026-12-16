@@ -1,78 +1,110 @@
 {
-  "day": 50,
+  "day": 51,
   "totalDays": 298,
-  "generatedAt": "2026-12-16T09:14:22.272Z",
+  "generatedAt": "2026-12-16T23:26:45.610Z",
   "words": [
     {
-      "day": 50,
-      "no": 491,
-      "en": "famous",
+      "day": 51,
+      "no": 501,
+      "en": "artist",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈɑːrtɪst/",
+      "th": "ศิลปิน",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 502,
+      "en": "photo",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈfəʊtəʊ/",
+      "th": "รูปถ่าย",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 503,
+      "en": "summer",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈsʌmər/",
+      "th": "ฤดูร้อน",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 504,
+      "en": "main",
       "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈfeɪməs/",
-      "th": "มีชื่อเสียง",
+      "ipa": "/meɪn/",
+      "th": "หลัก",
       "done": false
     },
     {
-      "day": 50,
-      "no": 492,
-      "en": "buy",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/baɪ/",
-      "th": "ซื้อ",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 493,
-      "en": "worker",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈwɜːrkər/",
-      "th": "คนงาน",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 494,
-      "en": "many",
-      "pos": "det., pron.",
-      "level": "A1",
-      "ipa": "/ˈmeni/",
-      "th": "มาก (นับได้)",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 495,
-      "en": "fun",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/fʌn/",
-      "th": "ความสนุก; สนุก",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 496,
-      "en": "part",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/pɑːrt/",
-      "th": "ส่วน",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 497,
-      "en": "price",
+      "day": 51,
+      "no": 505,
+      "en": "walk",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/praɪs/",
-      "th": "ราคา",
+      "ipa": "/wɔːk/",
+      "th": "การเดิน; เดิน",
       "done": false
     },
+    {
+      "day": 51,
+      "no": 506,
+      "en": "key",
+      "pos": "adj., n., v.",
+      "level": "A1",
+      "ipa": "/kiː/",
+      "th": "กุญแจ; สำคัญ",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 507,
+      "en": "interview",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/ˈɪntərvjuː/",
+      "th": "การสัมภาษณ์; สัมภาษณ์",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 508,
+      "en": "four",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/fɔːr/",
+      "th": "สี่",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 509,
+      "en": "cousin",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈkʌzn/",
+      "th": "ลูกพี่ลูกน้อง",
+      "done": false
+    },
+    {
+      "day": 51,
+      "no": 510,
+      "en": "party",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈpɑːrti/",
+      "th": "งานปาร์ตี้, พรรค",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 50,
       "no": 498,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 50,
-      "no": 499,
-      "en": "meat",
-      "pos": "n.",
+      "day": 48,
+      "no": 476,
+      "en": "small",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/miːt/",
-      "th": "เนื้อสัตว์",
+      "ipa": "/smɔːl/",
+      "th": "เล็ก",
       "done": false
     },
     {
-      "day": 50,
-      "no": 500,
-      "en": "dancer",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈdænsər/",
-      "th": "นักเต้น",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 49,
-      "no": 490,
-      "en": "mistake",
+      "day": 44,
+      "no": 432,
+      "en": "chart",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/mɪˈsteɪk/",
-      "th": "ความผิดพลาด",
-      "done": false
-    },
-    {
-      "day": 47,
-      "no": 468,
-      "en": "flight",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/flaɪt/",
-      "th": "เที่ยวบิน",
-      "done": false
-    },
-    {
-      "day": 43,
-      "no": 424,
-      "en": "correct",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/kəˈrekt/",
-      "th": "ถูกต้อง; แก้ไข",
+      "ipa": "/tʃɑːrt/",
+      "th": "แผนภูมิ",
       "done": false
     }
   ]
