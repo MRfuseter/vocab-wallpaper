@@ -1,58 +1,110 @@
 {
-  "day": 51,
+  "day": 52,
   "totalDays": 298,
-  "generatedAt": "2026-12-17T01:28:05.442Z",
+  "generatedAt": "2026-12-17T21:15:12.946Z",
   "words": [
     {
-      "day": 51,
-      "no": 501,
-      "en": "artist",
+      "day": 52,
+      "no": 511,
+      "en": "build",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/bɪld/",
+      "th": "สร้าง",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 512,
+      "en": "most",
+      "pos": "adv., det., pron.",
+      "level": "A1",
+      "ipa": "/məʊst/",
+      "th": "มากที่สุด",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 513,
+      "en": "ice",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈɑːrtɪst/",
-      "th": "ศิลปิน",
+      "ipa": "/aɪs/",
+      "th": "น้ำแข็ง",
       "done": false
     },
     {
-      "day": 51,
-      "no": 502,
-      "en": "photo",
+      "day": 52,
+      "no": 514,
+      "en": "at",
+      "pos": "prep.",
+      "level": "A1",
+      "ipa": "/ət/",
+      "th": "ที่, เวลา",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 515,
+      "en": "quickly",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/ˈkwɪkli/",
+      "th": "อย่างรวดเร็ว",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 516,
+      "en": "next",
+      "pos": "adj., adv., n.",
+      "level": "A1",
+      "ipa": "/nekst/",
+      "th": "ถัดไป",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 517,
+      "en": "if",
+      "pos": "conj.",
+      "level": "A1",
+      "ipa": "/ɪf/",
+      "th": "ถ้า",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 518,
+      "en": "of",
+      "pos": "prep.",
+      "level": "A1",
+      "ipa": "/əv/",
+      "th": "ของ",
+      "done": false
+    },
+    {
+      "day": 52,
+      "no": 519,
+      "en": "week",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈfəʊtəʊ/",
-      "th": "รูปถ่าย",
+      "ipa": "/wiːk/",
+      "th": "สัปดาห์",
       "done": false
     },
     {
-      "day": 51,
-      "no": 503,
-      "en": "summer",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈsʌmər/",
-      "th": "ฤดูร้อน",
-      "done": false
-    },
-    {
-      "day": 51,
-      "no": 504,
-      "en": "main",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/meɪn/",
-      "th": "หลัก",
-      "done": false
-    },
-    {
-      "day": 51,
-      "no": 505,
-      "en": "walk",
+      "day": 52,
+      "no": 520,
+      "en": "land",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/wɔːk/",
-      "th": "การเดิน; เดิน",
+      "ipa": "/lænd/",
+      "th": "ที่ดิน; ลงจอด",
       "done": false
-    },
+    }
+  ],
+  "review": [
     {
       "day": 51,
       "no": 506,
@@ -64,75 +116,23 @@
       "done": false
     },
     {
-      "day": 51,
-      "no": 507,
-      "en": "interview",
-      "pos": "n., v.",
+      "day": 49,
+      "no": 484,
+      "en": "always",
+      "pos": "adv.",
       "level": "A1",
-      "ipa": "/ˈɪntərvjuː/",
-      "th": "การสัมภาษณ์; สัมภาษณ์",
+      "ipa": "/ˈɔːlweɪz/",
+      "th": "เสมอ",
       "done": false
     },
     {
-      "day": 51,
-      "no": 508,
-      "en": "four",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/fɔːr/",
-      "th": "สี่",
-      "done": false
-    },
-    {
-      "day": 51,
-      "no": 509,
-      "en": "cousin",
+      "day": 45,
+      "no": 450,
+      "en": "job",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈkʌzn/",
-      "th": "ลูกพี่ลูกน้อง",
-      "done": false
-    },
-    {
-      "day": 51,
-      "no": 510,
-      "en": "party",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈpɑːrti/",
-      "th": "งานปาร์ตี้, พรรค",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 50,
-      "no": 498,
-      "en": "test",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/test/",
-      "th": "การทดสอบ; ทดสอบ",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 476,
-      "en": "small",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/smɔːl/",
-      "th": "เล็ก",
-      "done": false
-    },
-    {
-      "day": 44,
-      "no": 432,
-      "en": "chart",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/tʃɑːrt/",
-      "th": "แผนภูมิ",
+      "ipa": "/dʒɑːb/",
+      "th": "งาน",
       "done": false
     }
   ]
