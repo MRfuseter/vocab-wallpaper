@@ -1,38 +1,110 @@
 {
-  "day": 52,
+  "day": 53,
   "totalDays": 298,
-  "generatedAt": "2026-12-17T23:41:04.906Z",
+  "generatedAt": "2026-12-18T21:09:50.003Z",
   "words": [
     {
-      "day": 52,
-      "no": 511,
-      "en": "build",
-      "pos": "v.",
+      "day": 53,
+      "no": 521,
+      "en": "because",
+      "pos": "conj.",
       "level": "A1",
-      "ipa": "/bɪld/",
-      "th": "สร้าง",
+      "ipa": "/bɪˈkəz/",
+      "th": "เพราะว่า",
       "done": false
     },
     {
-      "day": 52,
-      "no": 512,
-      "en": "most",
-      "pos": "adv., det., pron.",
-      "level": "A1",
-      "ipa": "/məʊst/",
-      "th": "มากที่สุด",
-      "done": false
-    },
-    {
-      "day": 52,
-      "no": 513,
-      "en": "ice",
+      "day": 53,
+      "no": 522,
+      "en": "period",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/aɪs/",
-      "th": "น้ำแข็ง",
+      "ipa": "/ˈpɪriəd/",
+      "th": "ช่วงเวลา",
       "done": false
     },
+    {
+      "day": 53,
+      "no": 523,
+      "en": "dress",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/dres/",
+      "th": "ชุดเดรส; แต่งตัว",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 524,
+      "en": "busy",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈbɪzi/",
+      "th": "ยุ่ง",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 525,
+      "en": "dance",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/dæns/",
+      "th": "การเต้น; เต้น",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 526,
+      "en": "bottle",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈbɑːtl/",
+      "th": "ขวด",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 527,
+      "en": "camera",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈkæmrə/",
+      "th": "กล้องถ่ายรูป",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 528,
+      "en": "quite",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/kwaɪt/",
+      "th": "ค่อนข้าง",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 529,
+      "en": "uncle",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈʌŋkl/",
+      "th": "ลุง, น้า, อา (ชาย)",
+      "done": false
+    },
+    {
+      "day": 53,
+      "no": 530,
+      "en": "a",
+      "pos": "article",
+      "level": "A1",
+      "ipa": "/ə/",
+      "th": "หนึ่ง (คำนำหน้านามทั่วไป)",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 52,
       "no": 514,
@@ -44,95 +116,23 @@
       "done": false
     },
     {
-      "day": 52,
-      "no": 515,
-      "en": "quickly",
-      "pos": "adv.",
+      "day": 50,
+      "no": 492,
+      "en": "buy",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/ˈkwɪkli/",
-      "th": "อย่างรวดเร็ว",
+      "ipa": "/baɪ/",
+      "th": "ซื้อ",
       "done": false
     },
     {
-      "day": 52,
-      "no": 516,
-      "en": "next",
-      "pos": "adj., adv., n.",
-      "level": "A1",
-      "ipa": "/nekst/",
-      "th": "ถัดไป",
-      "done": false
-    },
-    {
-      "day": 52,
-      "no": 517,
-      "en": "if",
-      "pos": "conj.",
-      "level": "A1",
-      "ipa": "/ɪf/",
-      "th": "ถ้า",
-      "done": false
-    },
-    {
-      "day": 52,
-      "no": 518,
-      "en": "of",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/əv/",
-      "th": "ของ",
-      "done": false
-    },
-    {
-      "day": 52,
-      "no": 519,
-      "en": "week",
+      "day": 46,
+      "no": 458,
+      "en": "city",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/wiːk/",
-      "th": "สัปดาห์",
-      "done": false
-    },
-    {
-      "day": 52,
-      "no": 520,
-      "en": "land",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/lænd/",
-      "th": "ที่ดิน; ลงจอด",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 51,
-      "no": 506,
-      "en": "key",
-      "pos": "adj., n., v.",
-      "level": "A1",
-      "ipa": "/kiː/",
-      "th": "กุญแจ; สำคัญ",
-      "done": false
-    },
-    {
-      "day": 49,
-      "no": 484,
-      "en": "always",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/ˈɔːlweɪz/",
-      "th": "เสมอ",
-      "done": false
-    },
-    {
-      "day": 45,
-      "no": 450,
-      "en": "job",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/dʒɑːb/",
-      "th": "งาน",
+      "ipa": "/ˈsɪti/",
+      "th": "เมือง",
       "done": false
     }
   ]
