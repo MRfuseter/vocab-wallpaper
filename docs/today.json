@@ -1,18 +1,110 @@
 {
-  "day": 53,
+  "day": 54,
   "totalDays": 298,
-  "generatedAt": "2026-12-18T23:45:14.704Z",
+  "generatedAt": "2026-12-19T20:17:12.154Z",
   "words": [
     {
-      "day": 53,
-      "no": 521,
-      "en": "because",
-      "pos": "conj.",
+      "day": 54,
+      "no": 531,
+      "en": "card",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/bɪˈkəz/",
-      "th": "เพราะว่า",
+      "ipa": "/kɑːrd/",
+      "th": "การ์ด, บัตร",
       "done": false
     },
+    {
+      "day": 54,
+      "no": 532,
+      "en": "plant",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/plænt/",
+      "th": "พืช; ปลูก",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 533,
+      "en": "sound",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/saʊnd/",
+      "th": "เสียง; ฟังดู",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 534,
+      "en": "open",
+      "pos": "adj., v.",
+      "level": "A1",
+      "ipa": "/ˈəʊpən/",
+      "th": "เปิด",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 535,
+      "en": "may",
+      "pos": "n., modal",
+      "level": "A1",
+      "ipa": "/meɪ/",
+      "th": "อาจจะ (May = เดือนพฤษภาคม)",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 536,
+      "en": "soup",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/suːp/",
+      "th": "ซุป",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 537,
+      "en": "find",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/faɪnd/",
+      "th": "หา, พบ",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 538,
+      "en": "June",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/dʒuːn/",
+      "th": "เดือนมิถุนายน",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 539,
+      "en": "anyone",
+      "pos": "pron.",
+      "level": "A1",
+      "ipa": "/ˈeniwʌn/",
+      "th": "ใครก็ได้, ใครบ้าง",
+      "done": false
+    },
+    {
+      "day": 54,
+      "no": 540,
+      "en": "hate",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/heɪt/",
+      "th": "เกลียด",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 53,
       "no": 522,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 53,
-      "no": 523,
-      "en": "dress",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/dres/",
-      "th": "ชุดเดรส; แต่งตัว",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 524,
-      "en": "busy",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈbɪzi/",
-      "th": "ยุ่ง",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 525,
-      "en": "dance",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/dæns/",
-      "th": "การเต้น; เต้น",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 526,
-      "en": "bottle",
+      "day": 51,
+      "no": 510,
+      "en": "party",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈbɑːtl/",
-      "th": "ขวด",
+      "ipa": "/ˈpɑːrti/",
+      "th": "งานปาร์ตี้, พรรค",
       "done": false
     },
     {
-      "day": 53,
-      "no": 527,
-      "en": "camera",
+      "day": 47,
+      "no": 466,
+      "en": "TV",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈkæmrə/",
-      "th": "กล้องถ่ายรูป",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 528,
-      "en": "quite",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/kwaɪt/",
-      "th": "ค่อนข้าง",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 529,
-      "en": "uncle",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈʌŋkl/",
-      "th": "ลุง, น้า, อา (ชาย)",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 530,
-      "en": "a",
-      "pos": "article",
-      "level": "A1",
-      "ipa": "/ə/",
-      "th": "หนึ่ง (คำนำหน้านามทั่วไป)",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 52,
-      "no": 514,
-      "en": "at",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/ət/",
-      "th": "ที่, เวลา",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 492,
-      "en": "buy",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/baɪ/",
-      "th": "ซื้อ",
-      "done": false
-    },
-    {
-      "day": 46,
-      "no": 458,
-      "en": "city",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈsɪti/",
-      "th": "เมือง",
+      "ipa": "/ˌtiː ˈviː/",
+      "th": "ทีวี",
       "done": false
     }
   ]
