@@ -1,98 +1,110 @@
 {
-  "day": 54,
+  "day": 55,
   "totalDays": 298,
-  "generatedAt": "2026-12-19T23:10:34.157Z",
+  "generatedAt": "2026-12-20T20:35:07.680Z",
   "words": [
     {
-      "day": 54,
-      "no": 531,
-      "en": "card",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/kɑːrd/",
-      "th": "การ์ด, บัตร",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 532,
-      "en": "plant",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/plænt/",
-      "th": "พืช; ปลูก",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 533,
-      "en": "sound",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/saʊnd/",
-      "th": "เสียง; ฟังดู",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 534,
-      "en": "open",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/ˈəʊpən/",
-      "th": "เปิด",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 535,
-      "en": "may",
-      "pos": "n., modal",
-      "level": "A1",
-      "ipa": "/meɪ/",
-      "th": "อาจจะ (May = เดือนพฤษภาคม)",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 536,
-      "en": "soup",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/suːp/",
-      "th": "ซุป",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 537,
-      "en": "find",
+      "day": 55,
+      "no": 541,
+      "en": "begin",
       "pos": "v.",
       "level": "A1",
-      "ipa": "/faɪnd/",
-      "th": "หา, พบ",
+      "ipa": "/bɪˈɡɪn/",
+      "th": "เริ่ม",
       "done": false
     },
     {
-      "day": 54,
-      "no": 538,
-      "en": "June",
+      "day": 55,
+      "no": 542,
+      "en": "married",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈmærid/",
+      "th": "แต่งงานแล้ว",
+      "done": false
+    },
+    {
+      "day": 55,
+      "no": 543,
+      "en": "last",
+      "pos": "adv., det., n., v.",
+      "level": "A1",
+      "ipa": "/læst/",
+      "th": "สุดท้าย, ที่แล้ว; คงอยู่",
+      "done": false
+    },
+    {
+      "day": 55,
+      "no": 544,
+      "en": "its",
+      "pos": "det.",
+      "level": "A1",
+      "ipa": "/ɪts/",
+      "th": "ของมัน",
+      "done": false
+    },
+    {
+      "day": 55,
+      "no": 545,
+      "en": "trip",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/trɪp/",
+      "th": "การเดินทาง, ทริป; สะดุด",
+      "done": false
+    },
+    {
+      "day": 55,
+      "no": 546,
+      "en": "rice",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/dʒuːn/",
-      "th": "เดือนมิถุนายน",
+      "ipa": "/raɪs/",
+      "th": "ข้าว",
       "done": false
     },
     {
-      "day": 54,
-      "no": 539,
-      "en": "anyone",
-      "pos": "pron.",
+      "day": 55,
+      "no": 547,
+      "en": "bank",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈeniwʌn/",
-      "th": "ใครก็ได้, ใครบ้าง",
+      "ipa": "/bæŋk/",
+      "th": "ธนาคาร, ริมฝั่ง",
       "done": false
     },
+    {
+      "day": 55,
+      "no": 548,
+      "en": "just",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/dʒʌst/",
+      "th": "แค่, เพิ่งจะ",
+      "done": false
+    },
+    {
+      "day": 55,
+      "no": 549,
+      "en": "health",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/helθ/",
+      "th": "สุขภาพ",
+      "done": false
+    },
+    {
+      "day": 55,
+      "no": 550,
+      "en": "all",
+      "pos": "adv., det., pron.",
+      "level": "A1",
+      "ipa": "/ɔːl/",
+      "th": "ทั้งหมด",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 54,
       "no": 540,
@@ -102,37 +114,25 @@
       "ipa": "/heɪt/",
       "th": "เกลียด",
       "done": false
-    }
-  ],
-  "review": [
+    },
     {
-      "day": 53,
-      "no": 522,
-      "en": "period",
-      "pos": "n.",
+      "day": 52,
+      "no": 518,
+      "en": "of",
+      "pos": "prep.",
       "level": "A1",
-      "ipa": "/ˈpɪriəd/",
-      "th": "ช่วงเวลา",
+      "ipa": "/əv/",
+      "th": "ของ",
       "done": false
     },
     {
-      "day": 51,
-      "no": 510,
-      "en": "party",
-      "pos": "n.",
+      "day": 48,
+      "no": 474,
+      "en": "fine",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈpɑːrti/",
-      "th": "งานปาร์ตี้, พรรค",
-      "done": false
-    },
-    {
-      "day": 47,
-      "no": 466,
-      "en": "TV",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˌtiː ˈviː/",
-      "th": "ทีวี",
+      "ipa": "/faɪn/",
+      "th": "ดี, สบายดี; ค่าปรับ",
       "done": false
     }
   ]
