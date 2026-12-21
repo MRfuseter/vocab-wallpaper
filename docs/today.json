@@ -1,78 +1,110 @@
 {
-  "day": 55,
+  "day": 56,
   "totalDays": 298,
-  "generatedAt": "2026-12-20T23:41:00.228Z",
+  "generatedAt": "2026-12-21T23:37:24.383Z",
   "words": [
     {
-      "day": 55,
-      "no": 541,
-      "en": "begin",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/bɪˈɡɪn/",
-      "th": "เริ่ม",
-      "done": false
-    },
-    {
-      "day": 55,
-      "no": 542,
-      "en": "married",
+      "day": 56,
+      "no": 551,
+      "en": "quiet",
       "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈmærid/",
-      "th": "แต่งงานแล้ว",
+      "ipa": "/ˈkwaɪət/",
+      "th": "เงียบ",
       "done": false
     },
     {
-      "day": 55,
-      "no": 543,
-      "en": "last",
-      "pos": "adv., det., n., v.",
+      "day": 56,
+      "no": 552,
+      "en": "taxi",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/læst/",
-      "th": "สุดท้าย, ที่แล้ว; คงอยู่",
+      "ipa": "/ˈtæksi/",
+      "th": "แท็กซี่",
       "done": false
     },
     {
-      "day": 55,
-      "no": 544,
-      "en": "its",
-      "pos": "det.",
+      "day": 56,
+      "no": 553,
+      "en": "as",
+      "pos": "adv., conj., prep.",
       "level": "A1",
-      "ipa": "/ɪts/",
-      "th": "ของมัน",
+      "ipa": "/əz/",
+      "th": "ในฐานะ, เท่ากับ, ขณะที่",
       "done": false
     },
     {
-      "day": 55,
-      "no": 545,
-      "en": "trip",
+      "day": 56,
+      "no": 554,
+      "en": "face",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/trɪp/",
-      "th": "การเดินทาง, ทริป; สะดุด",
+      "ipa": "/feɪs/",
+      "th": "ใบหน้า; เผชิญ",
       "done": false
     },
     {
-      "day": 55,
-      "no": 546,
-      "en": "rice",
+      "day": 56,
+      "no": 555,
+      "en": "traffic",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/raɪs/",
-      "th": "ข้าว",
+      "ipa": "/ˈtræfɪk/",
+      "th": "การจราจร",
       "done": false
     },
     {
-      "day": 55,
-      "no": 547,
-      "en": "bank",
-      "pos": "n.",
+      "day": 56,
+      "no": 556,
+      "en": "stand",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/bæŋk/",
-      "th": "ธนาคาร, ริมฝั่ง",
+      "ipa": "/stænd/",
+      "th": "ยืน; แผงขาย",
       "done": false
     },
+    {
+      "day": 56,
+      "no": 557,
+      "en": "nice",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/naɪs/",
+      "th": "ดี, น่ารัก",
+      "done": false
+    },
+    {
+      "day": 56,
+      "no": 558,
+      "en": "warm",
+      "pos": "adj., v.",
+      "level": "A1",
+      "ipa": "/wɔːrm/",
+      "th": "อบอุ่น",
+      "done": false
+    },
+    {
+      "day": 56,
+      "no": 559,
+      "en": "river",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈrɪvər/",
+      "th": "แม่น้ำ",
+      "done": false
+    },
+    {
+      "day": 56,
+      "no": 560,
+      "en": "plan",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/plæn/",
+      "th": "แผน; วางแผน",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 55,
       "no": 548,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 55,
-      "no": 549,
-      "en": "health",
+      "day": 53,
+      "no": 526,
+      "en": "bottle",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/helθ/",
-      "th": "สุขภาพ",
+      "ipa": "/ˈbɑːtl/",
+      "th": "ขวด",
       "done": false
     },
     {
-      "day": 55,
-      "no": 550,
-      "en": "all",
-      "pos": "adv., det., pron.",
+      "day": 49,
+      "no": 482,
+      "en": "thirteen",
+      "pos": "num.",
       "level": "A1",
-      "ipa": "/ɔːl/",
-      "th": "ทั้งหมด",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 54,
-      "no": 540,
-      "en": "hate",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/heɪt/",
-      "th": "เกลียด",
-      "done": false
-    },
-    {
-      "day": 52,
-      "no": 518,
-      "en": "of",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/əv/",
-      "th": "ของ",
-      "done": false
-    },
-    {
-      "day": 48,
-      "no": 474,
-      "en": "fine",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/faɪn/",
-      "th": "ดี, สบายดี; ค่าปรับ",
+      "ipa": "/ˌθɜːrˈtiːn/",
+      "th": "สิบสาม",
       "done": false
     }
   ]
