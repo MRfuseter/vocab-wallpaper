@@ -1,58 +1,110 @@
 {
-  "day": 56,
+  "day": 57,
   "totalDays": 298,
-  "generatedAt": "2026-12-22T02:12:55.593Z",
+  "generatedAt": "2026-12-22T21:59:14.010Z",
   "words": [
     {
-      "day": 56,
-      "no": 551,
-      "en": "quiet",
-      "pos": "adj.",
+      "day": 57,
+      "no": 561,
+      "en": "who",
+      "pos": "pron.",
       "level": "A1",
-      "ipa": "/ˈkwaɪət/",
-      "th": "เงียบ",
+      "ipa": "/huː/",
+      "th": "ใคร, ผู้ซึ่ง",
       "done": false
     },
     {
-      "day": 56,
-      "no": 552,
-      "en": "taxi",
+      "day": 57,
+      "no": 562,
+      "en": "football",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈtæksi/",
-      "th": "แท็กซี่",
+      "ipa": "/ˈfʊtbɔːl/",
+      "th": "ฟุตบอล",
       "done": false
     },
     {
-      "day": 56,
-      "no": 553,
-      "en": "as",
-      "pos": "adv., conj., prep.",
+      "day": 57,
+      "no": 563,
+      "en": "salad",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/əz/",
-      "th": "ในฐานะ, เท่ากับ, ขณะที่",
+      "ipa": "/ˈsæləd/",
+      "th": "สลัด",
       "done": false
     },
     {
-      "day": 56,
-      "no": 554,
-      "en": "face",
+      "day": 57,
+      "no": 564,
+      "en": "end",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/feɪs/",
-      "th": "ใบหน้า; เผชิญ",
+      "ipa": "/end/",
+      "th": "ตอนจบ; จบ",
       "done": false
     },
     {
-      "day": 56,
-      "no": 555,
-      "en": "traffic",
+      "day": 57,
+      "no": 565,
+      "en": "evening",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈtræfɪk/",
-      "th": "การจราจร",
+      "ipa": "/ˈiːvnɪŋ/",
+      "th": "ตอนเย็น",
       "done": false
     },
+    {
+      "day": 57,
+      "no": 566,
+      "en": "feeling",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈfiːlɪŋ/",
+      "th": "ความรู้สึก",
+      "done": false
+    },
+    {
+      "day": 57,
+      "no": 567,
+      "en": "be",
+      "pos": "v., aux.",
+      "level": "A1",
+      "ipa": "/bi/",
+      "th": "เป็น, อยู่, คือ",
+      "done": false
+    },
+    {
+      "day": 57,
+      "no": 568,
+      "en": "bike",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/baɪk/",
+      "th": "จักรยาน, มอเตอร์ไซค์",
+      "done": false
+    },
+    {
+      "day": 57,
+      "no": 569,
+      "en": "eighteen",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/ˌeɪˈtiːn/",
+      "th": "สิบแปด",
+      "done": false
+    },
+    {
+      "day": 57,
+      "no": 570,
+      "en": "body",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈbɑːdi/",
+      "th": "ร่างกาย",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 56,
       "no": 556,
@@ -64,75 +116,23 @@
       "done": false
     },
     {
-      "day": 56,
-      "no": 557,
-      "en": "nice",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/naɪs/",
-      "th": "ดี, น่ารัก",
-      "done": false
-    },
-    {
-      "day": 56,
-      "no": 558,
-      "en": "warm",
+      "day": 54,
+      "no": 534,
+      "en": "open",
       "pos": "adj., v.",
       "level": "A1",
-      "ipa": "/wɔːrm/",
-      "th": "อบอุ่น",
+      "ipa": "/ˈəʊpən/",
+      "th": "เปิด",
       "done": false
     },
     {
-      "day": 56,
-      "no": 559,
-      "en": "river",
+      "day": 50,
+      "no": 500,
+      "en": "dancer",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈrɪvər/",
-      "th": "แม่น้ำ",
-      "done": false
-    },
-    {
-      "day": 56,
-      "no": 560,
-      "en": "plan",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/plæn/",
-      "th": "แผน; วางแผน",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 55,
-      "no": 548,
-      "en": "just",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/dʒʌst/",
-      "th": "แค่, เพิ่งจะ",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 526,
-      "en": "bottle",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbɑːtl/",
-      "th": "ขวด",
-      "done": false
-    },
-    {
-      "day": 49,
-      "no": 482,
-      "en": "thirteen",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/ˌθɜːrˈtiːn/",
-      "th": "สิบสาม",
+      "ipa": "/ˈdænsər/",
+      "th": "นักเต้น",
       "done": false
     }
   ]
