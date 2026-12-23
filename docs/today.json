@@ -1,38 +1,110 @@
 {
-  "day": 57,
+  "day": 58,
   "totalDays": 298,
-  "generatedAt": "2026-12-23T00:33:38.534Z",
+  "generatedAt": "2026-12-23T21:56:46.611Z",
   "words": [
     {
-      "day": 57,
-      "no": 561,
-      "en": "who",
+      "day": 58,
+      "no": 571,
+      "en": "August",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈɔːɡəst/",
+      "th": "เดือนสิงหาคม",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 572,
+      "en": "Friday",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈfraɪdeɪ/",
+      "th": "วันศุกร์",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 573,
+      "en": "twice",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/twaɪs/",
+      "th": "สองครั้ง",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 574,
+      "en": "pink",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/pɪŋk/",
+      "th": "สีชมพู",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 575,
+      "en": "diet",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈdaɪət/",
+      "th": "อาหารการกิน, การควบคุมอาหาร",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 576,
+      "en": "ball",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/bɔːl/",
+      "th": "ลูกบอล",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 577,
+      "en": "oh",
+      "pos": "excl.",
+      "level": "A1",
+      "ipa": "/əʊ/",
+      "th": "โอ้",
+      "done": false
+    },
+    {
+      "day": 58,
+      "no": 578,
+      "en": "I",
       "pos": "pron.",
       "level": "A1",
-      "ipa": "/huː/",
-      "th": "ใคร, ผู้ซึ่ง",
+      "ipa": "/aɪ/",
+      "th": "ฉัน, ผม",
       "done": false
     },
     {
-      "day": 57,
-      "no": 562,
-      "en": "football",
+      "day": 58,
+      "no": 579,
+      "en": "night",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈfʊtbɔːl/",
-      "th": "ฟุตบอล",
+      "ipa": "/naɪt/",
+      "th": "กลางคืน",
       "done": false
     },
     {
-      "day": 57,
-      "no": 563,
-      "en": "salad",
-      "pos": "n.",
+      "day": 58,
+      "no": 580,
+      "en": "not",
+      "pos": "adv.",
       "level": "A1",
-      "ipa": "/ˈsæləd/",
-      "th": "สลัด",
+      "ipa": "/nɑːt/",
+      "th": "ไม่",
       "done": false
-    },
+    }
+  ],
+  "review": [
     {
       "day": 57,
       "no": 564,
@@ -44,95 +116,23 @@
       "done": false
     },
     {
-      "day": 57,
-      "no": 565,
-      "en": "evening",
-      "pos": "n.",
+      "day": 55,
+      "no": 542,
+      "en": "married",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈiːvnɪŋ/",
-      "th": "ตอนเย็น",
+      "ipa": "/ˈmærid/",
+      "th": "แต่งงานแล้ว",
       "done": false
     },
     {
-      "day": 57,
-      "no": 566,
-      "en": "feeling",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈfiːlɪŋ/",
-      "th": "ความรู้สึก",
-      "done": false
-    },
-    {
-      "day": 57,
-      "no": 567,
-      "en": "be",
-      "pos": "v., aux.",
-      "level": "A1",
-      "ipa": "/bi/",
-      "th": "เป็น, อยู่, คือ",
-      "done": false
-    },
-    {
-      "day": 57,
-      "no": 568,
-      "en": "bike",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/baɪk/",
-      "th": "จักรยาน, มอเตอร์ไซค์",
-      "done": false
-    },
-    {
-      "day": 57,
-      "no": 569,
-      "en": "eighteen",
+      "day": 51,
+      "no": 508,
+      "en": "four",
       "pos": "num.",
       "level": "A1",
-      "ipa": "/ˌeɪˈtiːn/",
-      "th": "สิบแปด",
-      "done": false
-    },
-    {
-      "day": 57,
-      "no": 570,
-      "en": "body",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbɑːdi/",
-      "th": "ร่างกาย",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 56,
-      "no": 556,
-      "en": "stand",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/stænd/",
-      "th": "ยืน; แผงขาย",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 534,
-      "en": "open",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/ˈəʊpən/",
-      "th": "เปิด",
-      "done": false
-    },
-    {
-      "day": 50,
-      "no": 500,
-      "en": "dancer",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈdænsər/",
-      "th": "นักเต้น",
+      "ipa": "/fɔːr/",
+      "th": "สี่",
       "done": false
     }
   ]
