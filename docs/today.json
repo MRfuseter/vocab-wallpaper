@@ -1,18 +1,110 @@
 {
-  "day": 58,
+  "day": 59,
   "totalDays": 298,
-  "generatedAt": "2026-12-24T00:29:29.190Z",
+  "generatedAt": "2026-12-24T21:59:46.228Z",
   "words": [
     {
-      "day": 58,
-      "no": 571,
-      "en": "August",
-      "pos": "n.",
+      "day": 59,
+      "no": 581,
+      "en": "sentence",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/ˈɔːɡəst/",
-      "th": "เดือนสิงหาคม",
+      "ipa": "/ˈsentəns/",
+      "th": "ประโยค; ตัดสินโทษ",
       "done": false
     },
+    {
+      "day": 59,
+      "no": 582,
+      "en": "work",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/wɜːrk/",
+      "th": "งาน; ทำงาน",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 583,
+      "en": "or",
+      "pos": "conj.",
+      "level": "A1",
+      "ipa": "/ɔːr/",
+      "th": "หรือ",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 584,
+      "en": "fourteen",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/ˌfɔːrˈtiːn/",
+      "th": "สิบสี่",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 585,
+      "en": "away",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/əˈweɪ/",
+      "th": "ห่างออกไป, ไม่อยู่",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 586,
+      "en": "fruit",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/fruːt/",
+      "th": "ผลไม้",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 587,
+      "en": "Wednesday",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈwenzdeɪ/",
+      "th": "วันพุธ",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 588,
+      "en": "thing",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/θɪŋ/",
+      "th": "สิ่ง",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 589,
+      "en": "Tuesday",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈtuːzdeɪ/",
+      "th": "วันอังคาร",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 590,
+      "en": "question",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/ˈkwestʃən/",
+      "th": "คำถาม; ถาม",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 58,
       "no": 572,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 58,
-      "no": 573,
-      "en": "twice",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/twaɪs/",
-      "th": "สองครั้ง",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 574,
-      "en": "pink",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/pɪŋk/",
-      "th": "สีชมพู",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 575,
-      "en": "diet",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈdaɪət/",
-      "th": "อาหารการกิน, การควบคุมอาหาร",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 576,
-      "en": "ball",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/bɔːl/",
-      "th": "ลูกบอล",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 577,
-      "en": "oh",
-      "pos": "excl.",
-      "level": "A1",
-      "ipa": "/əʊ/",
-      "th": "โอ้",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 578,
-      "en": "I",
-      "pos": "pron.",
-      "level": "A1",
-      "ipa": "/aɪ/",
-      "th": "ฉัน, ผม",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 579,
-      "en": "night",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/naɪt/",
-      "th": "กลางคืน",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 580,
-      "en": "not",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/nɑːt/",
-      "th": "ไม่",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 57,
-      "no": 564,
-      "en": "end",
+      "day": 56,
+      "no": 560,
+      "en": "plan",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/end/",
-      "th": "ตอนจบ; จบ",
+      "ipa": "/plæn/",
+      "th": "แผน; วางแผน",
       "done": false
     },
     {
-      "day": 55,
-      "no": 542,
-      "en": "married",
-      "pos": "adj.",
+      "day": 52,
+      "no": 516,
+      "en": "next",
+      "pos": "adj., adv., n.",
       "level": "A1",
-      "ipa": "/ˈmærid/",
-      "th": "แต่งงานแล้ว",
-      "done": false
-    },
-    {
-      "day": 51,
-      "no": 508,
-      "en": "four",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/fɔːr/",
-      "th": "สี่",
+      "ipa": "/nekst/",
+      "th": "ถัดไป",
       "done": false
     }
   ]
