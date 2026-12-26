@@ -1,78 +1,110 @@
 {
-  "day": 60,
+  "day": 61,
   "totalDays": 298,
-  "generatedAt": "2026-12-26T00:12:38.683Z",
+  "generatedAt": "2026-12-26T20:55:38.508Z",
   "words": [
     {
-      "day": 60,
-      "no": 591,
-      "en": "wife",
+      "day": 61,
+      "no": 601,
+      "en": "thirsty",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈθɜːrsti/",
+      "th": "กระหายน้ำ",
+      "done": false
+    },
+    {
+      "day": 61,
+      "no": 602,
+      "en": "compare",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/kəmˈper/",
+      "th": "เปรียบเทียบ",
+      "done": false
+    },
+    {
+      "day": 61,
+      "no": 603,
+      "en": "opposite",
+      "pos": "adj., adv., n., prep.",
+      "level": "A1",
+      "ipa": "/ˈɑːpəzɪt/",
+      "th": "ตรงข้าม",
+      "done": false
+    },
+    {
+      "day": 61,
+      "no": 604,
+      "en": "menu",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/waɪf/",
-      "th": "ภรรยา",
+      "ipa": "/ˈmenjuː/",
+      "th": "เมนู",
       "done": false
     },
     {
-      "day": 60,
-      "no": 592,
-      "en": "art",
+      "day": 61,
+      "no": 605,
+      "en": "man",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ɑːrt/",
-      "th": "ศิลปะ",
+      "ipa": "/mæn/",
+      "th": "ผู้ชาย",
       "done": false
     },
     {
-      "day": 60,
-      "no": 593,
-      "en": "salt",
+      "day": 61,
+      "no": 606,
+      "en": "probably",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/ˈprɑːbəbli/",
+      "th": "อาจจะ, น่าจะ",
+      "done": false
+    },
+    {
+      "day": 61,
+      "no": 607,
+      "en": "never",
+      "pos": "adv.",
+      "level": "A1",
+      "ipa": "/ˈnevər/",
+      "th": "ไม่เคย",
+      "done": false
+    },
+    {
+      "day": 61,
+      "no": 608,
+      "en": "around",
+      "pos": "adv., prep.",
+      "level": "A1",
+      "ipa": "/əˈraʊnd/",
+      "th": "รอบๆ, ประมาณ",
+      "done": false
+    },
+    {
+      "day": 61,
+      "no": 609,
+      "en": "cat",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/sɔːlt/",
-      "th": "เกลือ",
+      "ipa": "/kæt/",
+      "th": "แมว",
       "done": false
     },
     {
-      "day": 60,
-      "no": 594,
-      "en": "shop",
-      "pos": "n., v.",
+      "day": 61,
+      "no": 610,
+      "en": "favourite",
+      "pos": "adj., n.",
       "level": "A1",
-      "ipa": "/ʃɑːp/",
-      "th": "ร้านค้า; ซื้อของ",
+      "ipa": "/ˈfeɪvərɪt/",
+      "th": "ที่ชอบที่สุด",
       "done": false
-    },
-    {
-      "day": 60,
-      "no": 595,
-      "en": "music",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈmjuːzɪk/",
-      "th": "ดนตรี",
-      "done": false
-    },
-    {
-      "day": 60,
-      "no": 596,
-      "en": "could",
-      "pos": "modal",
-      "level": "A1",
-      "ipa": "/kəd/",
-      "th": "สามารถ (อดีต), อาจจะ",
-      "done": false
-    },
-    {
-      "day": 60,
-      "no": 597,
-      "en": "time",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/taɪm/",
-      "th": "เวลา, ครั้ง",
-      "done": false
-    },
+    }
+  ],
+  "review": [
     {
       "day": 60,
       "no": 598,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 60,
-      "no": 599,
-      "en": "colour",
+      "day": 58,
+      "no": 576,
+      "en": "ball",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈkʌlər/",
-      "th": "สี",
+      "ipa": "/bɔːl/",
+      "th": "ลูกบอล",
       "done": false
     },
     {
-      "day": 60,
-      "no": 600,
-      "en": "clock",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/klɑːk/",
-      "th": "นาฬิกา",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 59,
-      "no": 590,
-      "en": "question",
+      "day": 54,
+      "no": 532,
+      "en": "plant",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/ˈkwestʃən/",
-      "th": "คำถาม; ถาม",
-      "done": false
-    },
-    {
-      "day": 57,
-      "no": 568,
-      "en": "bike",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/baɪk/",
-      "th": "จักรยาน, มอเตอร์ไซค์",
-      "done": false
-    },
-    {
-      "day": 53,
-      "no": 524,
-      "en": "busy",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈbɪzi/",
-      "th": "ยุ่ง",
+      "ipa": "/plænt/",
+      "th": "พืช; ปลูก",
       "done": false
     }
   ]
