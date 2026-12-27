@@ -1,58 +1,110 @@
 {
-  "day": 61,
+  "day": 62,
   "totalDays": 298,
-  "generatedAt": "2026-12-26T23:45:38.834Z",
+  "generatedAt": "2026-12-27T21:27:47.283Z",
   "words": [
     {
-      "day": 61,
-      "no": 601,
-      "en": "thirsty",
+      "day": 62,
+      "no": 611,
+      "en": "bedroom",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈbedruːm/",
+      "th": "ห้องนอน",
+      "done": false
+    },
+    {
+      "day": 62,
+      "no": 612,
+      "en": "hospital",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈhɑːspɪtl/",
+      "th": "โรงพยาบาล",
+      "done": false
+    },
+    {
+      "day": 62,
+      "no": 613,
+      "en": "check",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/tʃek/",
+      "th": "การตรวจสอบ; ตรวจสอบ",
+      "done": false
+    },
+    {
+      "day": 62,
+      "no": 614,
+      "en": "boring",
       "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈθɜːrsti/",
-      "th": "กระหายน้ำ",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "th": "น่าเบื่อ",
       "done": false
     },
     {
-      "day": 61,
-      "no": 602,
-      "en": "compare",
-      "pos": "v.",
+      "day": 62,
+      "no": 615,
+      "en": "answer",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/kəmˈper/",
-      "th": "เปรียบเทียบ",
+      "ipa": "/ˈænsər/",
+      "th": "คำตอบ; ตอบ",
       "done": false
     },
     {
-      "day": 61,
-      "no": 603,
-      "en": "opposite",
-      "pos": "adj., adv., n., prep.",
+      "day": 62,
+      "no": 616,
+      "en": "once",
+      "pos": "adv., conj.",
       "level": "A1",
-      "ipa": "/ˈɑːpəzɪt/",
-      "th": "ตรงข้าม",
+      "ipa": "/wʌns/",
+      "th": "ครั้งหนึ่ง",
       "done": false
     },
     {
-      "day": 61,
-      "no": 604,
-      "en": "menu",
+      "day": 62,
+      "no": 617,
+      "en": "fact",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈmenjuː/",
-      "th": "เมนู",
+      "ipa": "/fækt/",
+      "th": "ข้อเท็จจริง",
       "done": false
     },
     {
-      "day": 61,
-      "no": 605,
-      "en": "man",
-      "pos": "n.",
+      "day": 62,
+      "no": 618,
+      "en": "final",
+      "pos": "adj., n.",
       "level": "A1",
-      "ipa": "/mæn/",
-      "th": "ผู้ชาย",
+      "ipa": "/ˈfaɪnl/",
+      "th": "สุดท้าย; รอบชิงชนะเลิศ",
       "done": false
     },
+    {
+      "day": 62,
+      "no": 619,
+      "en": "dark",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/dɑːrk/",
+      "th": "มืด",
+      "done": false
+    },
+    {
+      "day": 62,
+      "no": 620,
+      "en": "goodbye",
+      "pos": "excl., n.",
+      "level": "A1",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "th": "ลาก่อน",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 61,
       "no": 606,
@@ -64,75 +116,23 @@
       "done": false
     },
     {
-      "day": 61,
-      "no": 607,
-      "en": "never",
-      "pos": "adv.",
+      "day": 59,
+      "no": 584,
+      "en": "fourteen",
+      "pos": "num.",
       "level": "A1",
-      "ipa": "/ˈnevər/",
-      "th": "ไม่เคย",
+      "ipa": "/ˌfɔːrˈtiːn/",
+      "th": "สิบสี่",
       "done": false
     },
     {
-      "day": 61,
-      "no": 608,
-      "en": "around",
-      "pos": "adv., prep.",
+      "day": 55,
+      "no": 550,
+      "en": "all",
+      "pos": "adv., det., pron.",
       "level": "A1",
-      "ipa": "/əˈraʊnd/",
-      "th": "รอบๆ, ประมาณ",
-      "done": false
-    },
-    {
-      "day": 61,
-      "no": 609,
-      "en": "cat",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/kæt/",
-      "th": "แมว",
-      "done": false
-    },
-    {
-      "day": 61,
-      "no": 610,
-      "en": "favourite",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/ˈfeɪvərɪt/",
-      "th": "ที่ชอบที่สุด",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 60,
-      "no": 598,
-      "en": "see",
-      "pos": "v.",
-      "level": "A1",
-      "ipa": "/siː/",
-      "th": "เห็น",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 576,
-      "en": "ball",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/bɔːl/",
-      "th": "ลูกบอล",
-      "done": false
-    },
-    {
-      "day": 54,
-      "no": 532,
-      "en": "plant",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/plænt/",
-      "th": "พืช; ปลูก",
+      "ipa": "/ɔːl/",
+      "th": "ทั้งหมด",
       "done": false
     }
   ]
