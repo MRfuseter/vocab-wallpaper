@@ -1,38 +1,110 @@
 {
-  "day": 62,
+  "day": 63,
   "totalDays": 298,
-  "generatedAt": "2026-12-28T00:00:15.005Z",
+  "generatedAt": "2026-12-29T01:06:23.919Z",
   "words": [
     {
-      "day": 62,
-      "no": 611,
-      "en": "bedroom",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈbedruːm/",
-      "th": "ห้องนอน",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 612,
-      "en": "hospital",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈhɑːspɪtl/",
-      "th": "โรงพยาบาล",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 613,
-      "en": "check",
+      "day": 63,
+      "no": 621,
+      "en": "cost",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/tʃek/",
-      "th": "การตรวจสอบ; ตรวจสอบ",
+      "ipa": "/kɔːst/",
+      "th": "ค่าใช้จ่าย; มีราคา",
       "done": false
     },
+    {
+      "day": 63,
+      "no": 622,
+      "en": "seventy",
+      "pos": "num.",
+      "level": "A1",
+      "ipa": "/ˈsevnti/",
+      "th": "เจ็ดสิบ",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 623,
+      "en": "swim",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/swɪm/",
+      "th": "ว่ายน้ำ",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 624,
+      "en": "show",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/ʃəʊ/",
+      "th": "การแสดง; แสดง",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 625,
+      "en": "one",
+      "pos": "det., num., pron.",
+      "level": "A1",
+      "ipa": "/wʌn/",
+      "th": "หนึ่ง",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 626,
+      "en": "dog",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/dɔːɡ/",
+      "th": "สุนัข",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 627,
+      "en": "cheap",
+      "pos": "adj., adv.",
+      "level": "A1",
+      "ipa": "/tʃiːp/",
+      "th": "ถูก (ราคา)",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 628,
+      "en": "no one",
+      "pos": "pron.",
+      "level": "A1",
+      "ipa": "/ˈnəʊ wʌn/",
+      "th": "ไม่มีใคร",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 629,
+      "en": "but",
+      "pos": "conj., prep.",
+      "level": "A1",
+      "ipa": "/bət/",
+      "th": "แต่",
+      "done": false
+    },
+    {
+      "day": 63,
+      "no": 630,
+      "en": "from",
+      "pos": "prep.",
+      "level": "A1",
+      "ipa": "/frəm/",
+      "th": "จาก",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 62,
       "no": 614,
@@ -44,95 +116,23 @@
       "done": false
     },
     {
-      "day": 62,
-      "no": 615,
-      "en": "answer",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/ˈænsər/",
-      "th": "คำตอบ; ตอบ",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 616,
-      "en": "once",
-      "pos": "adv., conj.",
-      "level": "A1",
-      "ipa": "/wʌns/",
-      "th": "ครั้งหนึ่ง",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 617,
-      "en": "fact",
+      "day": 60,
+      "no": 592,
+      "en": "art",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/fækt/",
-      "th": "ข้อเท็จจริง",
+      "ipa": "/ɑːrt/",
+      "th": "ศิลปะ",
       "done": false
     },
     {
-      "day": 62,
-      "no": 618,
-      "en": "final",
-      "pos": "adj., n.",
+      "day": 56,
+      "no": 558,
+      "en": "warm",
+      "pos": "adj., v.",
       "level": "A1",
-      "ipa": "/ˈfaɪnl/",
-      "th": "สุดท้าย; รอบชิงชนะเลิศ",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 619,
-      "en": "dark",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/dɑːrk/",
-      "th": "มืด",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 620,
-      "en": "goodbye",
-      "pos": "excl., n.",
-      "level": "A1",
-      "ipa": "/ˌɡʊdˈbaɪ/",
-      "th": "ลาก่อน",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 61,
-      "no": 606,
-      "en": "probably",
-      "pos": "adv.",
-      "level": "A1",
-      "ipa": "/ˈprɑːbəbli/",
-      "th": "อาจจะ, น่าจะ",
-      "done": false
-    },
-    {
-      "day": 59,
-      "no": 584,
-      "en": "fourteen",
-      "pos": "num.",
-      "level": "A1",
-      "ipa": "/ˌfɔːrˈtiːn/",
-      "th": "สิบสี่",
-      "done": false
-    },
-    {
-      "day": 55,
-      "no": 550,
-      "en": "all",
-      "pos": "adv., det., pron.",
-      "level": "A1",
-      "ipa": "/ɔːl/",
-      "th": "ทั้งหมด",
+      "ipa": "/wɔːrm/",
+      "th": "อบอุ่น",
       "done": false
     }
   ]
