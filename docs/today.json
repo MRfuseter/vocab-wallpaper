@@ -1,18 +1,110 @@
 {
-  "day": 63,
+  "day": 64,
   "totalDays": 298,
-  "generatedAt": "2026-12-29T03:03:09.991Z",
+  "generatedAt": "2026-12-29T22:43:20.222Z",
   "words": [
     {
-      "day": 63,
-      "no": 621,
-      "en": "cost",
-      "pos": "n., v.",
+      "day": 64,
+      "no": 631,
+      "en": "welcome",
+      "pos": "adj., excl., n., v.",
       "level": "A1",
-      "ipa": "/kɔːst/",
-      "th": "ค่าใช้จ่าย; มีราคา",
+      "ipa": "/ˈwelkəm/",
+      "th": "ยินดีต้อนรับ",
       "done": false
     },
+    {
+      "day": 64,
+      "no": 632,
+      "en": "sandwich",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈsænwɪtʃ/",
+      "th": "แซนด์วิช",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 633,
+      "en": "red",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/red/",
+      "th": "สีแดง",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 634,
+      "en": "pretty",
+      "pos": "adj., adv.",
+      "level": "A1",
+      "ipa": "/ˈprɪti/",
+      "th": "สวย; ค่อนข้าง",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 635,
+      "en": "front",
+      "pos": "adj., n.",
+      "level": "A1",
+      "ipa": "/frʌnt/",
+      "th": "ด้านหน้า",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 636,
+      "en": "understand",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/ˌʌndərˈstænd/",
+      "th": "เข้าใจ",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 637,
+      "en": "nobody",
+      "pos": "pron.",
+      "level": "A1",
+      "ipa": "/ˈnəʊbədi/",
+      "th": "ไม่มีใคร",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 638,
+      "en": "stay",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/steɪ/",
+      "th": "อยู่, พัก",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 639,
+      "en": "pepper",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈpepər/",
+      "th": "พริกไทย",
+      "done": false
+    },
+    {
+      "day": 64,
+      "no": 640,
+      "en": "lunch",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/lʌntʃ/",
+      "th": "อาหารกลางวัน",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 63,
       "no": 622,
@@ -24,115 +116,23 @@
       "done": false
     },
     {
-      "day": 63,
-      "no": 623,
-      "en": "swim",
-      "pos": "n., v.",
+      "day": 61,
+      "no": 610,
+      "en": "favourite",
+      "pos": "adj., n.",
       "level": "A1",
-      "ipa": "/swɪm/",
-      "th": "ว่ายน้ำ",
+      "ipa": "/ˈfeɪvərɪt/",
+      "th": "ที่ชอบที่สุด",
       "done": false
     },
     {
-      "day": 63,
-      "no": 624,
-      "en": "show",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/ʃəʊ/",
-      "th": "การแสดง; แสดง",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 625,
-      "en": "one",
-      "pos": "det., num., pron.",
-      "level": "A1",
-      "ipa": "/wʌn/",
-      "th": "หนึ่ง",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 626,
-      "en": "dog",
+      "day": 57,
+      "no": 566,
+      "en": "feeling",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/dɔːɡ/",
-      "th": "สุนัข",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 627,
-      "en": "cheap",
-      "pos": "adj., adv.",
-      "level": "A1",
-      "ipa": "/tʃiːp/",
-      "th": "ถูก (ราคา)",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 628,
-      "en": "no one",
-      "pos": "pron.",
-      "level": "A1",
-      "ipa": "/ˈnəʊ wʌn/",
-      "th": "ไม่มีใคร",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 629,
-      "en": "but",
-      "pos": "conj., prep.",
-      "level": "A1",
-      "ipa": "/bət/",
-      "th": "แต่",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 630,
-      "en": "from",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/frəm/",
-      "th": "จาก",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 62,
-      "no": 614,
-      "en": "boring",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈbɔːrɪŋ/",
-      "th": "น่าเบื่อ",
-      "done": false
-    },
-    {
-      "day": 60,
-      "no": 592,
-      "en": "art",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ɑːrt/",
-      "th": "ศิลปะ",
-      "done": false
-    },
-    {
-      "day": 56,
-      "no": 558,
-      "en": "warm",
-      "pos": "adj., v.",
-      "level": "A1",
-      "ipa": "/wɔːrm/",
-      "th": "อบอุ่น",
+      "ipa": "/ˈfiːlɪŋ/",
+      "th": "ความรู้สึก",
       "done": false
     }
   ]
