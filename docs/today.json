@@ -1,78 +1,110 @@
 {
-  "day": 65,
+  "day": 66,
   "totalDays": 298,
-  "generatedAt": "2026-12-31T01:07:43.850Z",
+  "generatedAt": "2026-12-31T22:40:31.293Z",
   "words": [
     {
-      "day": 65,
-      "no": 641,
-      "en": "homework",
+      "day": 66,
+      "no": 651,
+      "en": "mile",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈhəʊmwɜːrk/",
-      "th": "การบ้าน",
+      "ipa": "/maɪl/",
+      "th": "ไมล์",
       "done": false
     },
     {
-      "day": 65,
-      "no": 642,
-      "en": "turn",
+      "day": 66,
+      "no": 652,
+      "en": "please",
+      "pos": "excl., v.",
+      "level": "A1",
+      "ipa": "/pliːz/",
+      "th": "กรุณา; ทำให้พอใจ",
+      "done": false
+    },
+    {
+      "day": 66,
+      "no": 653,
+      "en": "should",
+      "pos": "modal",
+      "level": "A1",
+      "ipa": "/ʃəd/",
+      "th": "ควร",
+      "done": false
+    },
+    {
+      "day": 66,
+      "no": 654,
+      "en": "order",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/tɜːrn/",
-      "th": "ตา (ถึงคิว); หมุน, เลี้ยว",
+      "ipa": "/ˈɔːrdər/",
+      "th": "คำสั่ง, ลำดับ; สั่ง",
       "done": false
     },
     {
-      "day": 65,
-      "no": 643,
-      "en": "yourself",
-      "pos": "pron.",
+      "day": 66,
+      "no": 655,
+      "en": "text",
+      "pos": "n., v.",
       "level": "A1",
-      "ipa": "/jɔːrˈself/",
-      "th": "ตัวคุณเอง",
+      "ipa": "/tekst/",
+      "th": "ข้อความ; ส่งข้อความ",
       "done": false
     },
     {
-      "day": 65,
-      "no": 644,
-      "en": "language",
-      "pos": "n.",
+      "day": 66,
+      "no": 656,
+      "en": "rich",
+      "pos": "adj.",
       "level": "A1",
-      "ipa": "/ˈlæŋɡwɪdʒ/",
-      "th": "ภาษา",
+      "ipa": "/rɪtʃ/",
+      "th": "รวย",
       "done": false
     },
     {
-      "day": 65,
-      "no": 645,
-      "en": "half",
-      "pos": "adv., det., n., pron.",
-      "level": "A1",
-      "ipa": "/hæf/",
-      "th": "ครึ่ง",
-      "done": false
-    },
-    {
-      "day": 65,
-      "no": 646,
-      "en": "afternoon",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˌæftərˈnuːn/",
-      "th": "ตอนบ่าย",
-      "done": false
-    },
-    {
-      "day": 65,
-      "no": 647,
-      "en": "add",
+      "day": 66,
+      "no": 657,
+      "en": "arrive",
       "pos": "v.",
       "level": "A1",
-      "ipa": "/æd/",
-      "th": "เพิ่ม, บวก",
+      "ipa": "/əˈraɪv/",
+      "th": "มาถึง",
       "done": false
     },
+    {
+      "day": 66,
+      "no": 658,
+      "en": "policeman",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/pəˈliːsmən/",
+      "th": "ตำรวจ (ชาย)",
+      "done": false
+    },
+    {
+      "day": 66,
+      "no": 659,
+      "en": "common",
+      "pos": "adj.",
+      "level": "A1",
+      "ipa": "/ˈkɑːmən/",
+      "th": "ทั่วไป, ร่วมกัน",
+      "done": false
+    },
+    {
+      "day": 66,
+      "no": 660,
+      "en": "television",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈtelɪvɪʒn/",
+      "th": "โทรทัศน์",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 65,
       "no": 648,
@@ -84,55 +116,23 @@
       "done": false
     },
     {
-      "day": 65,
-      "no": 649,
-      "en": "guess",
+      "day": 63,
+      "no": 626,
+      "en": "dog",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/dɔːɡ/",
+      "th": "สุนัข",
+      "done": false
+    },
+    {
+      "day": 59,
+      "no": 582,
+      "en": "work",
       "pos": "n., v.",
       "level": "A1",
-      "ipa": "/ɡes/",
-      "th": "การเดา; เดา",
-      "done": false
-    },
-    {
-      "day": 65,
-      "no": 650,
-      "en": "meeting",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈmiːtɪŋ/",
-      "th": "การประชุม",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 64,
-      "no": 640,
-      "en": "lunch",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/lʌntʃ/",
-      "th": "อาหารกลางวัน",
-      "done": false
-    },
-    {
-      "day": 62,
-      "no": 618,
-      "en": "final",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/ˈfaɪnl/",
-      "th": "สุดท้าย; รอบชิงชนะเลิศ",
-      "done": false
-    },
-    {
-      "day": 58,
-      "no": 574,
-      "en": "pink",
-      "pos": "adj., n.",
-      "level": "A1",
-      "ipa": "/pɪŋk/",
-      "th": "สีชมพู",
+      "ipa": "/wɜːrk/",
+      "th": "งาน; ทำงาน",
       "done": false
     }
   ]
