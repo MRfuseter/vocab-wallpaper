@@ -1,58 +1,110 @@
 {
-  "day": 66,
+  "day": 67,
   "totalDays": 298,
-  "generatedAt": "2027-01-01T01:27:44.317Z",
+  "generatedAt": "2027-01-01T22:46:06.716Z",
   "words": [
     {
-      "day": 66,
-      "no": 651,
-      "en": "mile",
+      "day": 67,
+      "no": 661,
+      "en": "explain",
+      "pos": "v.",
+      "level": "A1",
+      "ipa": "/ɪkˈspleɪn/",
+      "th": "อธิบาย",
+      "done": false
+    },
+    {
+      "day": 67,
+      "no": 662,
+      "en": "museum",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/maɪl/",
-      "th": "ไมล์",
+      "ipa": "/mjuˈziːəm/",
+      "th": "พิพิธภัณฑ์",
       "done": false
     },
     {
-      "day": 66,
-      "no": 652,
-      "en": "please",
-      "pos": "excl., v.",
+      "day": 67,
+      "no": 663,
+      "en": "teach",
+      "pos": "v.",
       "level": "A1",
-      "ipa": "/pliːz/",
-      "th": "กรุณา; ทำให้พอใจ",
+      "ipa": "/tiːtʃ/",
+      "th": "สอน",
       "done": false
     },
     {
-      "day": 66,
-      "no": 653,
-      "en": "should",
+      "day": 67,
+      "no": 664,
+      "en": "would",
       "pos": "modal",
       "level": "A1",
-      "ipa": "/ʃəd/",
-      "th": "ควร",
+      "ipa": "/wʊd/",
+      "th": "จะ (เงื่อนไข/สุภาพ)",
       "done": false
     },
     {
-      "day": 66,
-      "no": 654,
-      "en": "order",
-      "pos": "n., v.",
+      "day": 67,
+      "no": 665,
+      "en": "hat",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/ˈɔːrdər/",
-      "th": "คำสั่ง, ลำดับ; สั่ง",
+      "ipa": "/hæt/",
+      "th": "หมวก",
       "done": false
     },
     {
-      "day": 66,
-      "no": 655,
-      "en": "text",
-      "pos": "n., v.",
+      "day": 67,
+      "no": 666,
+      "en": "hobby",
+      "pos": "n.",
       "level": "A1",
-      "ipa": "/tekst/",
-      "th": "ข้อความ; ส่งข้อความ",
+      "ipa": "/ˈhɑːbi/",
+      "th": "งานอดิเรก",
       "done": false
     },
+    {
+      "day": 67,
+      "no": 667,
+      "en": "few",
+      "pos": "adj., det., pron.",
+      "level": "A1",
+      "ipa": "/fjuː/",
+      "th": "น้อย, ไม่กี่",
+      "done": false
+    },
+    {
+      "day": 67,
+      "no": 668,
+      "en": "onion",
+      "pos": "n.",
+      "level": "A1",
+      "ipa": "/ˈʌnjən/",
+      "th": "หัวหอม",
+      "done": false
+    },
+    {
+      "day": 67,
+      "no": 669,
+      "en": "call",
+      "pos": "n., v.",
+      "level": "A1",
+      "ipa": "/kɔːl/",
+      "th": "การโทร; โทร, เรียก",
+      "done": false
+    },
+    {
+      "day": 67,
+      "no": 670,
+      "en": "she",
+      "pos": "pron.",
+      "level": "A1",
+      "ipa": "/ʃi/",
+      "th": "เธอ",
+      "done": false
+    }
+  ],
+  "review": [
     {
       "day": 66,
       "no": 656,
@@ -64,75 +116,23 @@
       "done": false
     },
     {
-      "day": 66,
-      "no": 657,
-      "en": "arrive",
-      "pos": "v.",
+      "day": 64,
+      "no": 634,
+      "en": "pretty",
+      "pos": "adj., adv.",
       "level": "A1",
-      "ipa": "/əˈraɪv/",
-      "th": "มาถึง",
+      "ipa": "/ˈprɪti/",
+      "th": "สวย; ค่อนข้าง",
       "done": false
     },
     {
-      "day": 66,
-      "no": 658,
-      "en": "policeman",
+      "day": 60,
+      "no": 600,
+      "en": "clock",
       "pos": "n.",
       "level": "A1",
-      "ipa": "/pəˈliːsmən/",
-      "th": "ตำรวจ (ชาย)",
-      "done": false
-    },
-    {
-      "day": 66,
-      "no": 659,
-      "en": "common",
-      "pos": "adj.",
-      "level": "A1",
-      "ipa": "/ˈkɑːmən/",
-      "th": "ทั่วไป, ร่วมกัน",
-      "done": false
-    },
-    {
-      "day": 66,
-      "no": 660,
-      "en": "television",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/ˈtelɪvɪʒn/",
-      "th": "โทรทัศน์",
-      "done": false
-    }
-  ],
-  "review": [
-    {
-      "day": 65,
-      "no": 648,
-      "en": "with",
-      "pos": "prep.",
-      "level": "A1",
-      "ipa": "/wɪð/",
-      "th": "กับ, ด้วย",
-      "done": false
-    },
-    {
-      "day": 63,
-      "no": 626,
-      "en": "dog",
-      "pos": "n.",
-      "level": "A1",
-      "ipa": "/dɔːɡ/",
-      "th": "สุนัข",
-      "done": false
-    },
-    {
-      "day": 59,
-      "no": 582,
-      "en": "work",
-      "pos": "n., v.",
-      "level": "A1",
-      "ipa": "/wɜːrk/",
-      "th": "งาน; ทำงาน",
+      "ipa": "/klɑːk/",
+      "th": "นาฬิกา",
       "done": false
     }
   ]
